@@ -336,19 +336,19 @@ def bg_planetary_rings(qid):
 def bg_sacred_starburst(qid):
     stops = [(0, (8, 14, 34)), (0.45, (16, 32, 70)), (0.8, (24, 48, 98)), (1, (10, 14, 30))]
     img = create_gradient(stops)
-    img = add_glow(img, 540, 960, 420, (30, 70, 140))
+    img = add_glow(img, 540, 960, 420, (24, 56, 115))
     d = ImageDraw.Draw(img)
-    # Sacred geometry compass/mandala rings
+    # Subtle sacred geometry compass/mandala rings (muted so foreground text pops cleanly)
     cx, cy = 540, 960
-    gold = (210, 185, 120)
+    muted_gold = (110, 98, 68)
     for cr in [200, 340, 480]:
-        d.ellipse((cx - cr, cy - cr, cx + cr, cy + cr), outline=gold, width=1)
+        d.ellipse((cx - cr, cy - cr, cx + cr, cy + cr), outline=muted_gold, width=1)
     # 8 Radial Spokes
     for deg in range(0, 360, 45):
         rad = math.radians(deg)
         x2 = cx + int(520 * math.cos(rad))
         y2 = cy + int(520 * math.sin(rad))
-        d.line((cx, cy, x2, y2), fill=gold, width=1)
+        d.line((cx, cy, x2, y2), fill=muted_gold, width=1)
     return img, (245, 215, 135), (210, 185, 115)
 
 def bg_autumn_twilight(qid):
@@ -437,91 +437,189 @@ THEME_GENERATORS = [
     bg_sunset_god_rays,    # 15: Sunset God Rays & Horizon Twilight
 ]
 
-def render_reel_cover(qid, tag, lines, out_path):
+def infer_category(tag, category=None):
+    if category in ("shayari", "motivation"):
+        return category
+    tl = (tag or "").strip().lower()
+    if tl in ("jaun elia", "mirza ghalib") or "ghalib" in tl or "jaun" in tl:
+        return "shayari"
+    return "motivation"
+
+def wrap_quote_lines(lines, draw, font, max_width=820):
+    """Wrap any line wider than max_width into visually balanced halves without orphan single words."""
+    wrapped = []
+    for raw_line in lines:
+        line = raw_line.strip()
+        if not line:
+            continue
+        if draw.textlength(line, font=font) <= max_width:
+            wrapped.append(line)
+            continue
+        words = line.split()
+        if len(words) >= 4:
+            # Find balanced split point closest to the middle where both halves fit max_width
+            best_split = None
+            best_diff = float("inf")
+            for idx in range(2, len(words) - 1):
+                left = " ".join(words[:idx])
+                right = " ".join(words[idx:])
+                lw = draw.textlength(left, font=font)
+                rw = draw.textlength(right, font=font)
+                if lw <= max_width and rw <= max_width:
+                    diff = abs(lw - rw)
+                    if diff < best_diff:
+                        best_diff = diff
+                        best_split = (left, right)
+            if best_split:
+                wrapped.extend(best_split)
+                continue
+        # Fallback greedy wrap if line needs > 2 rows
+        current = ""
+        for w in words:
+            candidate = f"{current} {w}".strip()
+            if current and draw.textlength(candidate, font=font) > max_width:
+                wrapped.append(current)
+                current = w
+            else:
+                current = candidate
+        if current:
+            wrapped.append(current)
+    return wrapped
+
+def render_reel_cover(qid, tag, lines, out_path, category=None):
     # Select theme dynamically based on quote ID
     generator = THEME_GENERATORS[qid % len(THEME_GENERATORS)]
     img, accent, tag_accent = generator(qid)
+    cat = infer_category(tag, category)
 
     d = ImageDraw.Draw(img)
 
-    # 1. Top Watermark (Safe Zone: Y = 230, well below status bar)
+    # 1. Top Watermark (Safe Zone: Y = 225, well below Reels top UI)
     fl_wm = get_latin_font(32)
     wm_text = WATERMARK
     w_wm = d.textlength(wm_text, font=fl_wm)
-    # Dark contrast pill behind watermark for 100% legibility on any theme
-    pill_pad_x, pill_pad_y = 24, 10
+    pill_pad_x, pill_pad_y = 26, 11
     pill_box = (
-        (W - w_wm) / 2 - pill_pad_x, 230 - pill_pad_y,
-        (W + w_wm) / 2 + pill_pad_x, 230 + 36 + pill_pad_y
+        (W - w_wm) / 2 - pill_pad_x, 225 - pill_pad_y,
+        (W + w_wm) / 2 + pill_pad_x, 225 + 36 + pill_pad_y
     )
     sh_pill = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(sh_pill).rounded_rectangle(pill_box, radius=18, fill=(0, 0, 0, 140))
-    img.paste(sh_pill, (0, 0), sh_pill)
+    ImageDraw.Draw(sh_pill).rounded_rectangle(pill_box, radius=20, fill=(0, 0, 0, 155))
+    img = Image.alpha_composite(img.convert("RGBA"), sh_pill).convert("RGB")
     d = ImageDraw.Draw(img)
-    d.text(((W - w_wm) / 2, 230), wm_text, font=fl_wm, fill=tag_accent)
+    d.text(((W - w_wm) / 2, 225), wm_text, font=fl_wm, fill=tag_accent)
 
-    # 2. Tag Badge (Safe Zone: Y = 460)
-    tag_text = f"— {tag} —"
-    ft = get_text_font(tag_text, 36, bold=False)
-    tw = d.textlength(tag_text, font=ft)
-    d.text(((W - tw) / 2, 460), tag_text, font=ft, fill=accent)
-    d.line(((W - 140) / 2, 515, (W + 140) / 2, 515), fill=accent, width=2)
-
-    # 3. Center Hindi / Roman Shayari Couplet
-    # Dynamically scale font to fit within safe margins and optical center
+    # 2. Compute responsive typography inside 830px inner width so lines avoid orphan wraps
     all_text = " ".join(lines)
-    n_lines = len(lines)
-    if n_lines == 2:
-        y0 = 800
-        size = 62
-        while size > 38 and max(d.textlength(ln, font=get_text_font(all_text, size, bold=True)) for ln in lines) > 880:
-            size -= 2
-        line_spacing = int(size * 1.88)
-    elif n_lines == 3:
-        y0 = 730
-        size = 58
-        while size > 36 and max(d.textlength(ln, font=get_text_font(all_text, size, bold=True)) for ln in lines) > 860:
-            size -= 2
-        line_spacing = int(size * 1.84)
-    else:  # 4 lines
-        y0 = 660
-        size = 54
-        while size > 34 and max(d.textlength(ln, font=get_text_font(all_text, size, bold=True)) for ln in lines) > 860:
-            size -= 2
-        line_spacing = int(size * 1.80)
+    size = 50 if len(lines) <= 2 else (46 if len(lines) == 3 else 44)
+    wrapped_lines = wrap_quote_lines(lines, d, get_text_font(all_text, size, bold=True), max_width=830)
+    while (len(wrapped_lines) > 6 or max((d.textlength(ln, font=get_text_font(all_text, size, bold=True)) for ln in wrapped_lines), default=0) > 835) and size > 36:
+        size -= 2
+        wrapped_lines = wrap_quote_lines(lines, d, get_text_font(all_text, size, bold=True), max_width=830)
 
     fm = get_text_font(all_text, size, bold=True)
+    line_spacing = int(size * 1.62)
+    n_rendered = len(wrapped_lines)
+
+    # Measure vertical layout centered around Y = 900
+    kicker_h = 34 if cat == "motivation" else 0
+    badge_h = 48
+    divider_h = 26
+    top_quote_gap = 68
+    lines_h = n_rendered * line_spacing
+    bottom_quote_gap = 46
+
+    inner_h = kicker_h + badge_h + divider_h + top_quote_gap + lines_h + bottom_quote_gap
+    card_pad_top = 56
+    card_pad_bot = 52
+    card_h = inner_h + card_pad_top + card_pad_bot
+    card_top = int(900 - card_h / 2)
+    card_left, card_right = 58, W - 58
+    card_bot = card_top + card_h
+
+    # 3. Sleek Dark Frosted Glass Card behind header + quote for >10:1 contrast on ALL 16 themes
+    card_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    cd = ImageDraw.Draw(card_layer)
+    # Soft outer shadow
+    cd.rounded_rectangle(
+        (card_left - 4, card_top + 6, card_right + 4, card_bot + 14),
+        radius=38,
+        fill=(0, 0, 0, 95)
+    )
+    card_layer = card_layer.filter(ImageFilter.GaussianBlur(14))
+    cd2 = ImageDraw.Draw(card_layer)
+    cd2.rounded_rectangle(
+        (card_left, card_top, card_right, card_bot),
+        radius=36,
+        fill=(8, 12, 24, 185),
+        outline=(accent[0], accent[1], accent[2], 105),
+        width=2
+    )
+    img = Image.alpha_composite(img.convert("RGBA"), card_layer).convert("RGB")
+    d = ImageDraw.Draw(img)
+
+    cur_y = card_top + card_pad_top
+
+    # Kicker for Motivation reels
+    if cat == "motivation":
+        fk = get_latin_bold_font(22)
+        kicker_text = "DAILY MOTIVATION"
+        kw = d.textlength(kicker_text, font=fk)
+        d.text(((W - kw) / 2, cur_y), kicker_text, font=fk, fill=tag_accent)
+        cur_y += kicker_h
+
+    # Author / Topic Badge
+    tag_text = f"— {tag} —"
+    ft = get_text_font(tag_text, 34, bold=True)
+    tw = d.textlength(tag_text, font=ft)
+    d.text(((W - tw) / 2, cur_y), tag_text, font=ft, fill=accent)
+    cur_y += badge_h
+    d.line(((W - 150) / 2, cur_y, (W + 150) / 2, cur_y), fill=accent, width=2)
+    cur_y += divider_h
 
     # Opening quotation mark
-    fq = get_latin_bold_font(80)
-    d.text(((W - 60) / 2, y0 - 95), "“", font=fq, fill=accent)
+    fq = get_latin_bold_font(74)
+    d.text(((W - 44) / 2, cur_y - 10), "“", font=fq, fill=accent)
+    cur_y += top_quote_gap
 
-    y = y0
-    for ln in lines:
+    # Crisp Centered Quote Lines
+    for ln in wrapped_lines:
         w = d.textlength(ln, font=fm)
-        # Deep multi-pass drop shadow for guaranteed readability over any background
+        tx = (W - w) / 2
         sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        sh_draw = ImageDraw.Draw(sh)
-        sh_draw.text(((W - w) / 2 + 4, y + 4), ln, font=fm, fill=(0, 0, 0, 220))
-        sh_draw.text(((W - w) / 2 - 2, y - 2), ln, font=fm, fill=(0, 0, 0, 180))
-        sh = sh.filter(ImageFilter.GaussianBlur(6))
-        img.paste(sh, (0, 0), sh)
-        # Foreground crisp white text
-        ImageDraw.Draw(img).text(((W - w) / 2, y), ln, font=fm, fill=(255, 255, 255))
-        y += line_spacing
+        ImageDraw.Draw(sh).text((tx + 2, cur_y + 3), ln, font=fm, fill=(0, 0, 0, 190))
+        sh = sh.filter(ImageFilter.GaussianBlur(4))
+        img = Image.alpha_composite(img.convert("RGBA"), sh).convert("RGB")
+        ImageDraw.Draw(img).text((tx, cur_y), ln, font=fm, fill=(255, 255, 255))
+        cur_y += line_spacing
 
     # Closing quotation mark
-    d.text(((W - 60) / 2, y - 20), "”", font=fq, fill=accent)
+    d = ImageDraw.Draw(img)
+    d.text(((W - 44) / 2, cur_y - 6), "”", font=fq, fill=accent)
 
-    # 4. Bottom CTA (Safe Zone: Y = 1480, safely above Reels caption area)
+    # 4. Bottom CTA (Safe Zone: Y = 1495, inside subtle pill above Reels caption area)
     fl_sub = get_latin_font(26)
-    sub_text = "Follow @sabir_usmani_077 for daily shayari"
+    sub_text = (
+        "Follow @sabir_usmani_077 for daily motivation"
+        if cat == "motivation"
+        else "Follow @sabir_usmani_077 for daily shayari"
+    )
     w_sub = d.textlength(sub_text, font=fl_sub)
-    d.text(((W - w_sub) / 2, 1480), sub_text, font=fl_sub, fill=(225, 230, 245, 180))
+    cta_y = max(1495, card_bot + 55)
+    cta_y = min(cta_y, 1560)
+    cta_pill = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(cta_pill).rounded_rectangle(
+        ((W - w_sub) / 2 - 22, cta_y - 8, (W + w_sub) / 2 + 22, cta_y + 34),
+        radius=16,
+        fill=(0, 0, 0, 125)
+    )
+    img = Image.alpha_composite(img.convert("RGBA"), cta_pill).convert("RGB")
+    d = ImageDraw.Draw(img)
+    d.text(((W - w_sub) / 2, cta_y), sub_text, font=fl_sub, fill=(235, 240, 250))
 
     img.convert("RGB").save(out_path, quality=95, optimize=True)
     theme_idx = qid % len(THEME_GENERATORS)
-    print(f"Rendered Reel cover frame [Theme #{theme_idx}]: {out_path} ({W}x{H})")
+    print(f"Rendered Reel cover frame [Theme #{theme_idx}, {cat}]: {out_path} ({W}x{H})")
     return out_path
 
 def build_reel_video(frame_img, out_mp4, audio_file=None, duration=11):
@@ -592,12 +690,12 @@ def build_reel_video(frame_img, out_mp4, audio_file=None, duration=11):
     print(f"Successfully compiled Reel MP4: {out_mp4} ({size_mb:.2f} MB, {duration}s)")
     return out_mp4, duration
 
-def render_reel(qid, tag, lines, out_video_path, out_cover_path, duration=11, audio_file=None):
+def render_reel(qid, tag, lines, out_video_path, out_cover_path, duration=11, audio_file=None, category=None):
     os.makedirs(os.path.dirname(os.path.abspath(out_video_path)), exist_ok=True)
     os.makedirs(os.path.dirname(os.path.abspath(out_cover_path)), exist_ok=True)
 
     # 1. Render cover & base visual frame with daily unique procedural background
-    render_reel_cover(qid, tag, lines, out_cover_path)
+    render_reel_cover(qid, tag, lines, out_cover_path, category=category)
 
     # 2. Select background music (rotates across the 3 requested BGM tracks)
     if not audio_file:

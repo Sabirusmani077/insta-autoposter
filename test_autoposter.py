@@ -3,7 +3,7 @@ import json
 import unittest
 from PIL import Image
 
-from quality import validate_quote, score_candidate, select_best_candidate, is_duplicate_or_too_similar
+from quality import validate_quote, score_candidate, select_best_candidate, is_duplicate_or_too_similar, get_quote_category
 from render import render, WATERMARK as WATERMARK_FEED
 from render_reel import render_reel, render_reel_cover, WATERMARK as WATERMARK_REEL, W as REEL_W, H as REEL_H, get_daily_bgm, BGM_TRACKS
 import main
@@ -286,6 +286,64 @@ class TestInstaAutoposter(unittest.TestCase):
         res = main.call("GET", "http://127.0.0.1:54321/nonexistent", {}, max_retries=1, fatal_exit=False)
         self.assertIsInstance(res, dict)
         self.assertIn("error", res)
+
+    def test_daily_alternation_shayari_and_motivation(self):
+        """Verify strict alternating sequence: Shayari -> Motivation -> Shayari -> Motivation."""
+        q1, _, _ = select_best_candidate(self.quotes, self.history)
+        self.assertIsNotNone(q1)
+        cat1 = get_quote_category(q1)
+        last_hist_cat = get_quote_category(self.history[-1])
+        self.assertNotEqual(cat1, last_hist_cat, "Next day category must alternate from last published day")
+
+        hist2 = self.history + [{"date": "2099-01-01", "id": q1["id"], "category": cat1, "tag": q1["tag"], "status": "published"}]
+        q2, _, _ = select_best_candidate(self.quotes, hist2)
+        self.assertIsNotNone(q2)
+        cat2 = get_quote_category(q2)
+        self.assertNotEqual(cat2, cat1, "Subsequent day category must flip back")
+
+        hist3 = hist2 + [{"date": "2099-01-02", "id": q2["id"], "category": cat2, "tag": q2["tag"], "status": "published"}]
+        q3, _, _ = select_best_candidate(self.quotes, hist3)
+        self.assertIsNotNone(q3)
+        cat3 = get_quote_category(q3)
+        self.assertEqual(cat3, cat1, "Day +3 must match Day +1 category")
+
+    def test_unposted_roman_hindi_quality_and_balance(self):
+        """Verify all unposted quotes are clean Roman Hindi and balanced between Motivation and Shayari."""
+        import re
+        pub_ids = {h.get("id") for h in self.history if h.get("status") == "published"}
+        unposted = [q for q in self.quotes if q.get("id") not in pub_ids]
+        self.assertGreater(len(unposted), 0)
+
+        mot_count = sum(1 for q in unposted if get_quote_category(q) == "motivation")
+        sha_count = sum(1 for q in unposted if get_quote_category(q) == "shayari")
+        self.assertEqual(mot_count, sha_count, "Unposted Motivation and Shayari pools should be evenly balanced")
+
+        for q in unposted:
+            full = " ".join(q.get("lines", []))
+            self.assertFalse(
+                any(0x0900 <= ord(c) <= 0x097F for c in full),
+                f"Unposted quote ID {q['id']} must be in Roman Hindi, found Devanagari"
+            )
+            for w in re.findall(r"[A-Za-z]+", full):
+                wl = w.lower()
+                if len(wl) > 3:
+                    self.assertRegex(wl, r"[aeiouy]", f"Word '{w}' in quote ID {q['id']} appears missing vowels")
+
+    def test_reel_cover_motivation_and_shayari_modes(self):
+        """Verify both Motivation and Shayari covers render cleanly at 1080x1920."""
+        m_cover = "images/test_mot_cover.jpg"
+        s_cover = "images/test_sha_cover.jpg"
+        try:
+            render_reel_cover(11, "Hausla", ["Waqt kitna bhi mushkil kyun na ho,", "Sabr aur mehnat se har mod badal jaata hai."], m_cover, category="motivation")
+            render_reel_cover(27, "Mirza Ghalib", ["Hazaaron khwahishein aisi ki har khwahish pe dam nikle,", "Bahut nikle mere armaan lekin phir bhi kam nikle."], s_cover, category="shayari")
+            for p in (m_cover, s_cover):
+                self.assertTrue(os.path.exists(p))
+                with Image.open(p) as im:
+                    self.assertEqual(im.size, (1080, 1920))
+        finally:
+            for p in (m_cover, s_cover):
+                if os.path.exists(p):
+                    os.remove(p)
 
 if __name__ == "__main__":
     unittest.main()

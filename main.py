@@ -12,12 +12,12 @@ except Exception:
 from PIL import Image
 from render_reel import render_reel, get_daily_bgm
 from render import render
-from quality import select_best_candidate, validate_quote
+from quality import select_best_candidate, validate_quote, get_quote_category
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 P = lambda f: os.path.join(ROOT, f)
 
-CAPTIONS = [
+SHAYARI_CAPTIONS = [
     "Ghalib aur Jaun ke alfaaz seedhe rooh mein utarte hain... 🖤",
     "Kaun si line aapke dil ko sabse zyada chhoo gayi? Comment mein likhein. ✒️",
     "Shayari pasand aaye to apne azeez doston ke saath zaroor share karein. 📖",
@@ -30,13 +30,36 @@ CAPTIONS = [
     "Shayari wahi jo dil se nikle aur rooh tak asar kar jaaye. 📜",
 ]
 
-REEL_HASH = [
+MOTIVATION_CAPTIONS = [
+    "Aaj ki khamosh mehnat kal ki kamyabi ki neev hai. 💪",
+    "Har mushkil waqt kuch naya sikhane aata hai, bas haar mat maano. 🔥",
+    "Bina ruke chalte raho, manzil khud raasta bana legi. ✨",
+    "Apne sapno par yakeen rakho aur roz ek kadam aage badhao. 🚀",
+    "Sabr aur lagan se har naamumkin kaam mumkin ho jaata hai. 🌱",
+    "Jise aaj is hausle ki zaroorat hai, use ye reel zaroor bhejein. ❤️",
+    "Ise save kar lein, jab bhi himmat kam lage to zaroor padhein. 🔖",
+    "Khud par bharosa rakho, tumhari mehnat ek din zaroor rang laayegi. 👑",
+    "Chhoti shuruat se mat daro, har bada safar pehle kadam se shuru hota hai. 🌟",
+    "Bheed ka hissa mat bano, apni mehnat se apni alag pehchaan banao. ⚡",
+]
+
+SHAYARI_HASH = [
     "#reels", "#reelsindia", "#instareels", "#reelsinstagram", "#viralreels",
     "#शायरी", "#हिंदीशायरी", "#उर्दूशायरी", "#hindishayari", "#urdushayari",
-    "#jaunelia", "#mirzaghalib", "#जौनएलिया", "#मिर्ज़ाग़ालिब", "#ghalib",
-    "#jauneliapoetry", "#ghalibpoetry", "#rekhta", "#sadshayari", "#shayari",
-    "#poetry", "#mohabbat", "#ishq", "#twolineshayari"
+    "#jaunelia", "#mirzaghalib", "#ghalib", "#jauneliapoetry", "#ghalibpoetry",
+    "#rekhta", "#sadshayari", "#shayari", "#poetry", "#mohabbat", "#ishq", "#twolineshayari"
 ]
+
+MOTIVATION_HASH = [
+    "#reels", "#reelsindia", "#instareels", "#reelsinstagram", "#viralreels",
+    "#motivation", "#hindimotivation", "#motivationalquotes", "#success", "#mindset",
+    "#selfgrowth", "#discipline", "#mehnat", "#kamyabi", "#hausla",
+    "#positivevibes", "#inspirationalreels", "#dailyinspiration", "#quotes", "#hardwork"
+]
+
+# Backward-compatible aliases
+CAPTIONS = SHAYARI_CAPTIONS
+REEL_HASH = SHAYARI_HASH
 
 def load(f, d):
     try:
@@ -78,7 +101,8 @@ def prepare():
         print("::error::Quote bank is empty or no valid candidates found.")
         sys.exit(1)
 
-    print(f"Selected Candidate ID: {best_quote['id']} | Tag: {best_quote['tag']} | Quality Score: {score}/100")
+    category = get_quote_category(best_quote)
+    print(f"Selected Candidate ID: {best_quote['id']} | Category: {category.upper()} | Tag: {best_quote['tag']} | Quality Score: {score}/100")
 
     # 3. Render Instagram Reel (1080x1920 MP4 Video + High-Res Cover Image)
     os.makedirs(P("videos"), exist_ok=True)
@@ -91,8 +115,8 @@ def prepare():
     n = len([h for h in hist if h.get("status") == "published"])
     selected_bgm = get_daily_bgm(n)
     bgm_name = os.path.basename(selected_bgm) if selected_bgm else "fallback"
-    print(f"Generating 1080x1920 Instagram Reel video (BGM: {bgm_name}, Track #{n % 3 + 1} of 3) and cover...")
-    render_reel(best_quote["id"], best_quote["tag"], best_quote["lines"], vid_abs_path, img_abs_path, audio_file=selected_bgm)
+    print(f"Generating 1080x1920 {category.capitalize()} Reel video (BGM: {bgm_name}, Track #{n % 3 + 1} of 3) and cover...")
+    render_reel(best_quote["id"], best_quote["tag"], best_quote["lines"], vid_abs_path, img_abs_path, audio_file=selected_bgm, category=category)
 
     # 4. Verify rendered video & cover
     if not os.path.exists(vid_abs_path):
@@ -115,19 +139,27 @@ def prepare():
         cover_size_kb = os.path.getsize(img_abs_path) / 1024
         print(f"Reel assets verified: Video {vid_size_kb:.1f} KB | Cover {width}x{height} (9:16 portrait), {cover_size_kb:.1f} KB")
 
-    # 5. Generate matching caption & relevant Reel hashtags
-    hook = CAPTIONS[n % len(CAPTIONS)]
+    # 5. Generate matching caption & relevant Reel hashtags per category
     tag_clean = f"#{best_quote['tag'].replace(' ', '')}"
+    if category == "motivation":
+        hook = MOTIVATION_CAPTIONS[n % len(MOTIVATION_CAPTIONS)]
+        selected_tags = ["#reels", "#reelsindia", "#hindimotivation", "#motivation", tag_clean]
+        hash_pool = MOTIVATION_HASH
+        credit_label = f"💡 {best_quote['tag']} | @sabir_usmani_077"
+    else:
+        hook = SHAYARI_CAPTIONS[n % len(SHAYARI_CAPTIONS)]
+        selected_tags = ["#reels", "#reelsindia", "#hindishayari", "#shayari", tag_clean]
+        hash_pool = SHAYARI_HASH
+        credit_label = f"✍️ {best_quote['tag']} | @sabir_usmani_077"
 
-    selected_tags = ["#reels", "#reelsindia", "#शायरी", "#hindishayari", tag_clean]
     for i in range(6):
-        selected_tags.append(REEL_HASH[(n * 3 + i) % len(REEL_HASH)])
+        selected_tags.append(hash_pool[(n * 3 + i) % len(hash_pool)])
     # Deduplicate while preserving order
     selected_tags = list(dict.fromkeys(selected_tags))
 
     caption = (
         f"{hook}\n\n"
-        f"✍️ {best_quote['tag']} | @sabir_usmani_077\n\n"
+        f"{credit_label}\n\n"
         + " ".join(selected_tags)
     )
 
@@ -137,6 +169,7 @@ def prepare():
     save("today.json", {
         "date": today,
         "id": best_quote["id"],
+        "category": category,
         "tag": best_quote["tag"],
         "score": score,
         "media_type": "REELS",
@@ -459,6 +492,7 @@ def publish():
         hist_entry = {
             "date": t["date"],
             "id": t["id"],
+            "category": t.get("category", get_quote_category(t)),
             "tag": t.get("tag", ""),
             "status": "published",
             "type": "reel",
@@ -529,6 +563,7 @@ def publish():
         hist_entry = {
             "date": t["date"],
             "id": t["id"],
+            "category": t.get("category", get_quote_category(t)),
             "tag": t.get("tag", ""),
             "status": "published",
             "type": "photo",

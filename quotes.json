@@ -7,7 +7,8 @@
       "जो रातों में भी जागते हैं,",
       "जो हार से डरते नहीं,",
       "वही इतिहास लिखते हैं।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 1,
@@ -17,7 +18,8 @@
       "सुबह को आना ही पड़ता है,",
       "सब्र रख, वक़्त बदलता है,",
       "हर दर्द को जाना ही पड़ता है।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 2,
@@ -25,7 +27,8 @@
     "lines": [
       "Be-dili kya yoonhi din guzar jaayenge,",
       "Sirf zinda rahe hum to mar jaayenge."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 3,
@@ -35,7 +38,8 @@
       "उठना ही असली पहचान है,",
       "जो हर बार खड़ा हो जाए,",
       "वही सबसे बड़ा इंसान है।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 4,
@@ -45,14 +49,16 @@
       "क़िस्मत की स्याही बनती है,",
       "जो मेहनत से नहीं डरता,",
       "उसकी तक़दीर बदलती है।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 5,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Hausla",
     "lines": [
-      "Hazaaron khwahishein aisi ki har khwahish pe dam nikle,",
-      "Bahut nikle mere armaan lekin phir bhi kam nikle."
+      "Waqt kitna bhi mushkil kyun na ho,",
+      "Sabr aur mehnat se har mod badal jaata hai."
     ]
   },
   {
@@ -61,22 +67,25 @@
     "lines": [
       "Saari duniya ke gham humaare hain,",
       "Aur sitam ye ki hum tumhaare hain."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 7,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Nikalna khuld se aadam ka sunte aaye hain lekin,",
-      "Bahut be-aabroo hokar tere kooche se hum nikle."
+      "Hazaaron khwahishein aisi ki har khwahish pe dam nikle,",
+      "Bahut nikle mere armaan lekin phir bhi kam nikle."
     ]
   },
   {
     "id": 8,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Mehnat",
     "lines": [
-      "Umr guzri hai imtihaanon mein,",
-      "Hum abhi tak tere nahi hote."
+      "Aaj ki khamosh mehnat hi,",
+      "Kal tumhari kamyabi ka shor banegi."
     ]
   },
   {
@@ -87,14 +96,16 @@
       "कभी हँसाकर, कभी रुलाकर,",
       "जो हर सबक़ को समझ ले,",
       "वो जीतता है मुस्कुराकर।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 10,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Mohabbat mein nahi hai farq jeene aur marne ka,",
-      "Usi ko dekh kar jeete hain jis kaafir pe dam nikle."
+      "Haath chhoote bhi to rishte nahi chhoda karte,",
+      "Waqt ki shaakh se lamhe nahi toda karte."
     ]
   },
   {
@@ -105,7 +116,8 @@
       "बीज बोकर इंतज़ार कर,",
       "मेहनत कभी बेकार नहीं जाती,",
       "बस सब्र का एतबार कर।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 12,
@@ -115,7 +127,8 @@
       "कोई पहचानता नहीं,",
       "रास्ता ख़ुद बनाने वाले को,",
       "दुनिया भूलती नहीं।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 13,
@@ -125,7 +138,8 @@
       "दुनिया की बातें छोड़ दे,",
       "जो ख़ुद को पहचान गया,",
       "वो हर तूफ़ान मोड़ दे।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 14,
@@ -133,14 +147,16 @@
     "lines": [
       "Jo guzaari na jaa saki hum se,",
       "Hum ne wo zindagi guzaari hai."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 15,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Kamyabi",
     "lines": [
-      "Khuda ke waaste parda na kaabe se utha zaahid,",
-      "Kahin aisa na ho yaan bhi wahi kaafir sanam nikle."
+      "Bheed ka hissa banne se behtar hai,",
+      "Apni alag pehchaan khud banana."
     ]
   },
   {
@@ -151,14 +167,16 @@
       "नज़रिया बदला तो रास्ता,",
       "रास्ता बदला तो मंज़िल बदलेगी,",
       "और मंज़िल बदली तो ज़िंदगी।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 17,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Haath chhoote bhi to rishte nahi chhoda karte,",
-      "Waqt ki shaakh se lamhe nahi toda karte."
+      "Dil-e-nadaan tujhe hua kya hai,",
+      "Aakhir is dard ki dawa kya hai."
     ]
   },
   {
@@ -169,14 +187,16 @@
       "जीत उतनी शानदार होगी,",
       "आज जो रास्ते कठिन हैं,",
       "कल वही पहचान होगी।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 19,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Sabr",
     "lines": [
-      "Ishq ne 'Ghalib' nikamma kar diya,",
-      "Varna hum bhi aadmi the kaam ke."
+      "Jitna bada tumhara sabr hoga,",
+      "Utni hi badi tumhari jeet hogi."
     ]
   },
   {
@@ -185,150 +205,169 @@
     "lines": [
       "Kitni dilkash ho tum kitna dil-joo hoon main,",
       "Kya sitam hai ki hum log mar jaayenge."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 21,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Dil-e-naadaan tujhe hua kya hai,",
-      "Aakhir is dard ki dawa kya hai."
+      "Umr guzri hai imtihaanon mein,",
+      "Hum abhi tak tere nahi hote."
     ]
   },
   {
     "id": 22,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Lakshya",
     "lines": [
-      "Ek hi to hawas rahi hai humein,",
-      "Apni haalat tabaah ki jaaye."
+      "Nigahein manzil par rakho,",
+      "Raaste ke kaante khud hat jaayenge."
     ]
   },
   {
     "id": 23,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Hum hain mushtaaq aur wo bezaar,",
-      "Ya ilaahi ye maajra kya hai."
+      "Ishq ne Ghalib nikamma kar diya,",
+      "Varna hum bhi aadmi the kaam ke."
     ]
   },
   {
     "id": 24,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Sapne",
     "lines": [
-      "Mujh ko aadat hai rooth jaane ki,",
-      "Aap mujh ko mana liya keeje."
+      "Sapne wo nahi jo neend mein aayein,",
+      "Sapne wo hain jo sone na dein."
     ]
   },
   {
     "id": 25,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Main bhi munh mein zbaan rakhtaa hoon,",
-      "Kaash poochho ki muddaaa kya hai."
+      "Mujh ko aadat hai rooth jaane ki,",
+      "Aap mujh ko mana liya kijiye."
     ]
   },
   {
     "id": 26,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Himmat",
     "lines": [
-      "Hum to jaise yahaan ke the hi nahi,",
-      "Dhoop the saaebaan the kya the."
+      "Ghir kar phir uthne ka naam hi,",
+      "Asli zindagi aur himmat hai."
     ]
   },
   {
     "id": 27,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Jab ki tujh bin nahi koi maujood,",
-      "Phir ye hangaamaa ai khuda kya hai."
+      "Main bhi munh mein zubaan rakhta hoon,",
+      "Kaash poochho ki muddaa kya hai."
     ]
   },
   {
     "id": 28,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Yakeen",
     "lines": [
-      "Shaam hi se bujhaa saa rahta hai,",
-      "Dil hua hai chiraagh muflis ka."
+      "Khud par bharosa rakhna seekho,",
+      "Duniya ki baatein waqt ke saath badalti hain."
     ]
   },
   {
     "id": 29,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Hum ko maaloom hai jannat ki haqeeqat lekin,",
-      "Dil ke khush rakhne ko 'Ghalib' ye khayaal achchha hai."
+      "Shaam hi se bujha sa rehta hai,",
+      "Dil hua hai chiraagh muflis ka."
     ]
   },
   {
     "id": 30,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Discipline",
     "lines": [
-      "Ab miri koi zindagi hi nahi,",
-      "Ab bhi tum meri zindagi ho kya."
+      "Roz ki chhoti aadat hi,",
+      "Bade badlaav ki shuruat hoti hai."
     ]
   },
   {
     "id": 31,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Ye na thi hmaari qismat ki wisaal-e-yaar hota,",
-      "Agar aur jeete rahte yahi intezaar hota."
+      "Hum ko maaloom hai jannat ki haqeeqat lekin,",
+      "Dil ke khush rakhne ko Ghalib ye khayal achha hai."
     ]
   },
   {
     "id": 32,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Soch",
     "lines": [
-      "Tu bhi chup hai main bhi chup hoon ye kaisi tanhai hai,",
-      "Tere saath bhi rah kar mujh ko teri yaad aayi hai."
+      "Soch badlo, nazariya badal jaayega,",
+      "Nazariya badla to naseeb bhi chamkega."
     ]
   },
   {
     "id": 33,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Tere waade par jie hum to ye jaan jhooth jaana,",
-      "Ki khushi se mar na jaate agar etbaar hota."
+      "Ab meri koi zindagi hi nahi,",
+      "Ab bhi tum meri zindagi ho kya."
     ]
   },
   {
     "id": 34,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Waqt",
     "lines": [
-      "Kya takalluf karein ye kahne mein,",
-      "Jo bhi khush hai hum us se jalte hain."
+      "Waqt sabko ek mauka zaroor deta hai,",
+      "Bas us waqt ke liye taiyaar rehna padta hai."
     ]
   },
   {
     "id": 35,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Koi mere dil se poochhe tere teer-e-nim-kash ko,",
-      "Ye khlish kahaan se hoti jo jigar ke paar hota."
+      "Ye na thi hamari qismat ki wisaal-e-yaar hota,",
+      "Agar aur jeete rehte yahi intezaar hota."
     ]
   },
   {
     "id": 36,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Safar",
     "lines": [
-      "Nyaa ek rishtaa paidaa kyun karein hum,",
-      "Bichharnaa hai to jhagraa kyun karein hum."
+      "Manzil se zyada khoobsurat,",
+      "Wo safar hota hai jo tumhe mazboot banaye."
     ]
   },
   {
     "id": 37,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Ye kahaan ki dosti hai ki bne hain dost naaseh,",
-      "Koi chaaraasaaz hota koi ghamgusaar hota."
+      "Tu bhi chup hai main bhi chup hoon ye kaisi tanhai hai,",
+      "Tere saath bhi reh kar mujh ko teri yaad aayi hai."
     ]
   },
   {
     "id": 38,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Koshish",
     "lines": [
-      "Khamoshi se ada ho rasm-e-doori,",
-      "Koi hangaamaa barpaa kyun karein hum."
+      "Koshish karne waalon ke liye,",
+      "Koi bhi deewar aakhiri nahi hoti."
     ]
   },
   {
@@ -339,54 +378,61 @@
       "हर घोर अंधेरा भी रास्ता छोड़ देता है,",
       "जो कभी नाउम्मीद नहीं होते जीवन में,",
       "उनका हर बंद दरवाज़ा भी खुल जाता है।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 40,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Kahaan may-khaane ka darwaazaa 'Ghalib' aur kahaan waaiz,",
-      "Par itna jaante hain kal wo jaata tha ki hum nikle."
+      "Tere waade par jiye hum to ye jaan jhooth jaana,",
+      "Ki khushi se mar na jaate agar aitbaar hota."
     ]
   },
   {
     "id": 41,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Umeed",
     "lines": [
-      "Haalat-e-haal ke sabab haalat-e-haal hi gayi,",
-      "Shauq mein kuchh nahi gaya shauq ki zindagi gayi."
+      "Andhera kitna bhi gehra kyun na ho,",
+      "Ek chhota sa diya raasta dikha deta hai."
     ]
   },
   {
     "id": 42,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Ranj se khoogar hua insaan to mit jaata hai ranj,",
-      "Mushkilein mujh par prin itni ki aasaan ho gaeen."
+      "Kya takalluf karein ye kehne mein,",
+      "Jo bhi khush hai hum us se jalte hain."
     ]
   },
   {
     "id": 43,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Jeet",
     "lines": [
-      "Zindagi kis tarah basar hogi,",
-      "Dil nahi lag raha mohabbat mein."
+      "Jeet unhi ke qadam choomti hai,",
+      "Jo haar ke baad bhi rukte nahi."
     ]
   },
   {
     "id": 44,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Kaaba kis munh se jaaoge 'Ghalib',",
-      "Sharm tum ko magar nahi aati."
+      "Ye kahaan ki dosti hai ki bane hain dost naaseh,",
+      "Koi chaarasaaz hota koi ghamgusaar hota."
     ]
   },
   {
     "id": 45,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Zindagi",
     "lines": [
-      "Main bhi bahut ajeeb hoon itna ajeeb hoon ki bas,",
-      "Khud ko tabaah kar liya aur mlaal bhi nahi."
+      "Zindagi aasan nahi hoti,",
+      "Ise himmat se aasan banana padta hai."
     ]
   },
   {
@@ -397,102 +443,115 @@
       "सच्चे सिपाही कभी रणभूमि में नहीं झुकते,",
       "जो अपने लक्ष्य को जीवन का आधार बना लें,",
       "वो रास्ते की किसी रुकावट पर नहीं रुकते।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 47,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Ibtidaa-e-ishq hai rotaa hai kya,",
-      "Aage aage dekhie hota hai kya."
+      "Naya ek rishta paida kyun karein hum,",
+      "Bichhadna hai to jhagra kyun karein hum."
     ]
   },
   {
     "id": 48,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Hausla",
     "lines": [
-      "Sab ka mdaawaa kar diya tum ne,",
-      "Meraa bhi koi ilaaj tha kya."
+      "Toofan mein bhi jo muskurana jaane,",
+      "Wahi mushkilon ko haraana jaane."
     ]
   },
   {
     "id": 49,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Aaina dekh apna saa munh le ke rah gaye,",
-      "Saahab ko dil na dene pe kitna ghuroor tha."
+      "Ranj se khoogar hua insaan to mit jaata hai ranj,",
+      "Mushkilein mujh par padin itni ki aasaan ho gayin."
     ]
   },
   {
     "id": 50,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Mehnat",
     "lines": [
-      "Us ki ummeed-e-naaz ka hamse ye maan tha ki aap,",
-      "Umr guzaar dijie umr guzaar di gayi."
+      "Paseene ki boond jab zameen par girti hai,",
+      "Tabhi kismat ki lakeerein banti hain."
     ]
   },
   {
     "id": 51,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Qaasid ke aate aate khat ek aur likh rkhoon,",
-      "Main jaantaa hoon jo wo likhenge jwaab mein."
+      "Khamoshi se ada ho rasm-e-doori,",
+      "Koi hangama barpa kyun karein hum."
     ]
   },
   {
     "id": 52,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Kamyabi",
     "lines": [
-      "Sharm, dahashat, jhijhak, preshaani,",
-      "Naaz se kaam kyun nahi letin."
+      "Kamyabi ek din mein nahi milti,",
+      "Magar ek din zaroor milti hai."
     ]
   },
   {
     "id": 53,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Husn-e-be-parwaa ko khud-bin o khud-aaraa kar diya,",
-      "Kya kiya main ne ki izhaar-e-tamanna kar diya."
+      "Kaaba kis munh se jaaoge Ghalib,",
+      "Sharm tum ko magar nahi aati."
     ]
   },
   {
     "id": 54,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Sabr",
     "lines": [
-      "Aap, wo, ji, magar, ye sab kya hai,",
-      "Tum miraa naam kyun nahi letin."
+      "Kuch cheezein waqt maangti hain,",
+      "Jaldi baazi mein aksar heere chhoot jaate hain."
     ]
   },
   {
     "id": 55,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Bas-ki dushwaar hai har kaam ka aasaan honaa,",
-      "Aadmi ko bhi mayassar nahi insaan honaa."
+      "Main bhi bahut ajeeb hoon itna ajeeb hoon ki bas,",
+      "Khud ko tabaah kar liya aur malaal bhi nahi."
     ]
   },
   {
     "id": 56,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Lakshya",
     "lines": [
-      "Kaun is ghar ki dekhbhaal kare,",
-      "Roz ek chiz toot jaati hai."
+      "Apna dhyan sirf kaam par rakho,",
+      "Taaliyan aur taane dono waqt ke saath aayenge."
     ]
   },
   {
     "id": 57,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Dard minnat-kash-e-dawa na hua,",
-      "Main na achchha hua buraa na hua."
+      "Ibtida-e-ishq hai rota hai kya,",
+      "Aage aage dekhiye hota hai kya."
     ]
   },
   {
     "id": 58,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Sapne",
     "lines": [
-      "Bahut nazdik aati jaa rahi ho,",
-      "Bichharne ka iraada kar liya kya."
+      "Bade khwaab dekhne ki himmat rakho,",
+      "Chhoti soch insaan ko aage nahi badhne deti."
     ]
   },
   {
@@ -503,30 +562,34 @@
       "हर घोर अंधेरा भी रास्ता छोड़ देता है,",
       "जो कभी नाउम्मीद नहीं होते जीवन में,",
       "उनका हर बंद दरवाज़ा भी खुल जाता है।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 60,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Na suno gar buraa kahe koi,",
-      "Na kaho gar buraa kare koi."
+      "Sab ka madaawa kar diya tum ne,",
+      "Mera bhi koi ilaaj tha kya."
     ]
   },
   {
     "id": 61,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Himmat",
     "lines": [
-      "Kya sitam hai ki ab tiri soorat,",
-      "Ghaur karne pe yaad aati hai."
+      "Darr ko apne dil se nikaal do,",
+      "Jeet hamesha darr ke aage khadi milti hai."
     ]
   },
   {
     "id": 62,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Rok lo gar ghalat chle koi,",
-      "Bakhsh do gar khata kare koi."
+      "Aaina dekh apna sa munh le ke reh gaye,",
+      "Saahab ko dil na dene pe kitna ghuroor tha."
     ]
   },
   {
@@ -537,14 +600,16 @@
       "जीतने वाले कभी बहानों के पीछे नहीं छुपते,",
       "जो अपनी मेहनत को ही अपनी इबादत बना लें,",
       "उनके क़दम मंज़िल से पहले कभी नहीं रुकते।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 64,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Yakeen",
     "lines": [
-      "Khwaab ki tarah bikhar jaane ko ji chaahtaa hai,",
-      "Aisi tanhai ki mar jaane ko ji chaahtaa hai."
+      "Jab koi saath na de to ghabrana mat,",
+      "Akele chalne waale hi naye raaste banate hain."
     ]
   },
   {
@@ -555,14 +620,16 @@
       "वही ज़िंदगी की बाज़ी जीतना सीख गया,",
       "हौसला अगर बुलंद हो तो पहाड़ भी छोटे हैं,",
       "जो लहरों से लड़ा वही समंदर जीत गया।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 66,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Meharbaan ho ke bulaa lo mujhe chaaho jis waqt,",
-      "Main gaya waqt nahi hoon ki phir aa bhi na skoon."
+      "Sharm dahshat jhijhak pareshaani,",
+      "Naaz se kaam kyun nahi leti."
     ]
   },
   {
@@ -571,94 +638,106 @@
     "lines": [
       "Hum ko yaaron ne yaad bhi na rkhaa,",
       "'Jaun' yaaron ke yaar the hum to."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 68,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Discipline",
     "lines": [
-      "Aah ko chaahie ek umr asar hone tak,",
-      "Kaun jitaa hai tiri zulf ke sar hone tak."
+      "Mood ke bharose mat baitho,",
+      "Kaam tab bhi karo jab dil na kare."
     ]
   },
   {
     "id": 69,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Ab nahi koi baat khatre ki,",
-      "Ab sabhi ko sabhi se khatraa hai."
+      "Bas ki dushwaar hai har kaam ka aasaan hona,",
+      "Aadmi ko bhi mayassar nahi insaan hona."
     ]
   },
   {
     "id": 70,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Soch",
     "lines": [
-      "Hamne maanaa ki tghaaful na kroge lekin,",
-      "Khaak ho jaayenge hum tum ko khabar hone tak."
+      "Jo beet gaya use chhodo,",
+      "Aane waale kal ko behtar banane mein lag jaao."
     ]
   },
   {
     "id": 71,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Aaj bahut din baad suna hai,",
-      "Us ka naam kisi ke munh se."
+      "Aap wo ji magar ye sab kya hai,",
+      "Tum mera naam kyun nahi leti."
     ]
   },
   {
     "id": 72,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Waqt",
     "lines": [
-      "Gham-e-hasti ka Asad kisse ho juz dard ilaaj,",
-      "Shama har rang mein jalti hai sahar hone tak."
+      "Apna qeemti waqt sahi jagah lagao,",
+      "Kyunki guzra hua kal kabhi wapas nahi aata."
     ]
   },
   {
     "id": 73,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Jaane ka koi raasta na bchaa,",
-      "Aa gaye hum kahaan se kis ke yahaan."
+      "Dard minnat-kash-e-dawa na hua,",
+      "Main na achha hua bura na hua."
     ]
   },
   {
     "id": 74,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Safar",
     "lines": [
-      "Aashiqi sabr-talab aur tamanna betaab,",
-      "Dil ka kya rang karoon khoon-e-jigar hone tak."
+      "Har roz ek percent behtar bano,",
+      "Saal ke ant mein khud par garv hoga."
     ]
   },
   {
     "id": 75,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Kaash hum bhi kisi ke hote 'Jaun',",
-      "Kaash koi hmaaraa bhi hota."
+      "Kaun is ghar ki dekhbhaal kare,",
+      "Roz ek cheez toot jaati hai."
     ]
   },
   {
     "id": 76,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Koshish",
     "lines": [
-      "Baazichaa-e-atfaal hai duniya mere aage,",
-      "Hota hai shab-o-roz tamaasha mere aage."
+      "Ek haar se khel khatam nahi hota,",
+      "Jab tak tum khud maidan na chhod do."
     ]
   },
   {
     "id": 77,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Is gli ne ye sun ke sabr kiya,",
-      "Jaane waale yahaan ke the hi nahi."
+      "Na suno gar bura kahe koi,",
+      "Na kaho gar bura kare koi."
     ]
   },
   {
     "id": 78,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Umeed",
     "lines": [
-      "Ek khel hai aurang-e-sulemaan mere nazar mein,",
-      "Ek baat hai ejaaz-e-msihaa mere aage."
+      "Jab saare darwaze band lagne lagein,",
+      "Tab ek naya rasta khud ban jaata hai."
     ]
   },
   {
@@ -669,22 +748,25 @@
       "हर अँधेरी रात के बाद ही नया सवेरा आता है,",
       "जो जल्दी में फ़ैसले करते हैं वो पछताते हैं,",
       "सब्र करने वाले को ही मंज़िल का फल भाता है।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 80,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Zakhm jo tum ne diya tha wo bhar gaya,",
-      "Ab koi doosraa nyaa zakhm dijie."
+      "Bahut nazdeek aati jaa rahi ho,",
+      "Bichhadne ka iraada kar liya kya."
     ]
   },
   {
     "id": 81,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Jeet",
     "lines": [
-      "Mat poochh ki kya haal hai meraa tere pichhe,",
-      "Tu dekh ki kya rang hai teraa mere aage."
+      "Asli jeet tab hoti hai,",
+      "Jab tum apni hi kamzoriyon ko hara dete ho."
     ]
   },
   {
@@ -693,30 +775,34 @@
     "lines": [
       "Meri aawaargi mein kuchh dakhl tumhaaraa bhi hai,",
       "Tum jo na milte to shaayad hum sudhar gaye hote."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 83,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Eemaan mujhe roke hai to khinche hai mujhe kufr,",
-      "Kaaba mere pichhe hai klisaa mere aage."
+      "Rok lo gar ghalat chale koi,",
+      "Bakhsh do gar khata kare koi."
     ]
   },
   {
     "id": 84,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Zindagi",
     "lines": [
-      "Mujh ko ruswaa bhi agar tum ne kiya tha to kya,",
-      "Hum to khud apne girebaan ke sitaare na hue."
+      "Har subah ek kora kaaghaz hoti hai,",
+      "Apni kahani khud shaan se likho."
     ]
   },
   {
     "id": 85,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Na tha kuchh to khuda tha kuchh na hota to khuda hota,",
-      "Duboyaa mujh ko hone ne na hota main to kya hota."
+      "Kya sitam hai ki ab teri soorat,",
+      "Ghaur karne pe yaad aati hai."
     ]
   },
   {
@@ -725,7 +811,8 @@
     "lines": [
       "Hum ne har baat ko samjhaa tha mohabbat lekin,",
       "Tum ne har baat ko bas khel samajh rakkhaa tha."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 87,
@@ -733,38 +820,43 @@
     "lines": [
       "Hui muddat ki 'Ghalib' bhar gaya par yaad aata hai,",
       "Wo har ek baat par kahna ki yoon hota to kya hota."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 88,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Hausla",
     "lines": [
-      "Be-qraari si be-qraari hai,",
-      "Wasl hai aur firaaq taari hai."
+      "Pahad chadhne ke liye bade qadam nahi,",
+      "Mazboot iraadon ki zaroorat hoti hai."
     ]
   },
   {
     "id": 89,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Koi ummeed bar nahi aati,",
-      "Koi soorat nazar nahi aati."
+      "Meharbaan ho ke bula lo mujhe chaaho jis waqt,",
+      "Main gaya waqt nahi hoon ki phir aa bhi na sakoon."
     ]
   },
   {
     "id": 90,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Mehnat",
     "lines": [
-      "Jo bhi aata hai saamne mere,",
-      "Us mein ek baat teri hoti hai."
+      "Aaj aaram chhodoge to,",
+      "Kal poori zindagi sukoon se jiyoge."
     ]
   },
   {
     "id": 91,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Aage aati thi haal-e-dil pe hansi,",
-      "Ab kisi baat par nahi aati."
+      "Khwaab ki tarah bikhar jaane ko ji chahta hai,",
+      "Aisi tanhai ki mar jaane ko ji chahta hai."
     ]
   },
   {
@@ -773,7 +865,8 @@
     "lines": [
       "Tum haqeeqat nahi ho hasrat ho,",
       "Jo na mil paaye wo mohabbat ho."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 93,
@@ -783,54 +876,61 @@
       "सब्र के इम्तेहान के बाद ही सम्मान नज़र आता है,",
       "जो नहीं डोलते कठिन से कठिन दौर में भी,",
       "उन्हें ही अपने जीवन में सच्चा मुकाम नज़र आता है।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 94,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Kamyabi",
     "lines": [
-      "Jaantaa hoon sawaab-e-taaat o zuhad,",
-      "Par tbiat idhar nahi aati."
+      "Log sirf tumhara nateeja dekhte hain,",
+      "Tumhari raat bhar ki mehnat koi nahi dekhta."
     ]
   },
   {
     "id": 95,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Mujh ko paane ki aarzoo na karo,",
-      "Main wo saaya hoon jo kabhi na milaa."
+      "Aah ko chahiye ek umr asar hone tak,",
+      "Kaun jeeta hai teri zulf ke sar hone tak."
     ]
   },
   {
     "id": 96,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Sabr",
     "lines": [
-      "Hai kuchh aisi hi baat jo chup hoon,",
-      "Varna kya baat kar nahi aati."
+      "Beej bone ke turant baad phal nahi milta,",
+      "Har kamyabi apna sahi mausam leti hai."
     ]
   },
   {
     "id": 97,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Kitne aish uraate honge kitne itraate honge,",
-      "Jaane kaise log wo honge jo us ko bhaate honge."
+      "Ab nahi koi baat khatre ki,",
+      "Ab sabhi ko sabhi se khatra hai."
     ]
   },
   {
     "id": 98,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Lakshya",
     "lines": [
-      "Kaaba mein jaa raha hoon to kya baat hai 'Asad',",
-      "Ghar to usi ka hai jo dil mein smaa gaya."
+      "Jinka maksad saaf hota hai,",
+      "Unhe bhatkane waale ruke nahi paate."
     ]
   },
   {
     "id": 99,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Yaaro kuchh to zikr karo us ki qayaamat baanhon ka,",
-      "Wo jo simatte honge in mein wo to mar jaate honge."
+      "Humne maana ki taghaaful na karoge lekin,",
+      "Khaak ho jaayenge hum tum ko khabar hone tak."
     ]
   },
   {
@@ -839,78 +939,88 @@
     "lines": [
       "Har ek baat pe kahte ho tum ki tu kya hai,",
       "Tumhin kaho ki ye andaaz-e-guftagu kya hai."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 101,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Sapne",
     "lines": [
-      "Ji hi ji mein wo jalti hogi soch ke karhti hogi,",
-      "Ghair ke ghar mein aaj humaare khat wo jlaate honge."
+      "Apne iraadon ko itna pakka kar lo,",
+      "Ki mushkilein khud tumse haar maanein."
     ]
   },
   {
     "id": 102,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Rgon mein daurte phirne ke hum nahi qaayal,",
-      "Jab aankh hi se na tapkaa to phir lhoo kya hai."
+      "Aaj bahut din baad suna hai,",
+      "Us ka naam kisi ke munh se."
     ]
   },
   {
     "id": 103,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Himmat",
     "lines": [
-      "Shaayad koi nyaa deewana milaa ho us ko,",
-      "Ab wo kis kis ko hmaari khaaniyaan sunaate honge."
+      "Jo samundar ki lehron se ladta hai,",
+      "Usi ki naav kinare tak pahunchti hai."
     ]
   },
   {
     "id": 104,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Chipak raha hai badan par lhoo se pairaahan,",
-      "Hmaari jeb ko ab haajat-e-rfoo kya hai."
+      "Aashiqi sabr-talab aur tamanna betaab,",
+      "Dil ka kya rang karoon khoon-e-jigar hone tak."
     ]
   },
   {
     "id": 105,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Yakeen",
     "lines": [
-      "Us gli mein gaye hue mujh ko zamaana bitaa,",
-      "Jaane ab log wahaan kis ko bulaate honge."
+      "Kisi aur se apni tulna mat karo,",
+      "Suraj aur chaand dono apne waqt par chamakte hain."
     ]
   },
   {
     "id": 106,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Jala hai jism jahaan dil bhi jal gaya hoga,",
-      "Kuredte ho jo ab raakh justjoo kya hai."
+      "Jaane ka koi raasta na bacha,",
+      "Aa gaye hum kahaan se kis ke yahaan."
     ]
   },
   {
     "id": 107,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Discipline",
     "lines": [
-      "Dard ki intiha bhi kya hogi,",
-      "Aankh sookhi hai dil pighaltaa hai."
+      "Kal par kaam mat taalo,",
+      "Safalta aaj ke liye gaye faisle se milti hai."
     ]
   },
   {
     "id": 108,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Ishq par zor nahi hai ye wo aatish 'Ghalib',",
-      "Ki lgaae na lge aur bujhaae na bne."
+      "Baazicha-e-atfaal hai duniya mere aage,",
+      "Hota hai shab-o-roz tamaasha mere aage."
     ]
   },
   {
     "id": 109,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Soch",
     "lines": [
-      "Jism ko rooh se judaa kar ke,",
-      "Hum ne chaaha tha mubtlaa honaa."
+      "Bahaane banana chhod doge jis din,",
+      "Usi din se taraqqi shuru ho jaayegi."
     ]
   },
   {
@@ -919,118 +1029,133 @@
     "lines": [
       "Nuktaa-chin hai gham-e-dil usko sunaae na bne,",
       "Kya bne baat jahaan baat bnaae na bne."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 111,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Ek ajab saa sukoot taari hai,",
-      "Dil mein jaise koi mkaan khaali hai."
+      "Kaash hum bhi kisi ke hote Jaun,",
+      "Kaash koi hamara bhi hota."
     ]
   },
   {
     "id": 112,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Waqt",
     "lines": [
-      "Ghair phirtaa hai lie yoon tere khat ko ki agar,",
-      "Koi poochhe ki ye kya hai to chhupaae na bne."
+      "Bura daur hamesha sikhane aata hai,",
+      "Taaki achhe waqt ki qadar samajh aa sake."
     ]
   },
   {
     "id": 113,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Main jo hoon 'Jaun-Elia' hoon jnaab,",
-      "Mujh pe ehsaan hai wfaat ka bhi."
+      "Mat poochh ki kya haal hai mera tere peechhe,",
+      "Tu dekh ki kya rang hai tera mere aage."
     ]
   },
   {
     "id": 114,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Safar",
     "lines": [
-      "Daam-e-har-mauj mein hai halqaa-e-sad-kaam-e-nahang,",
-      "Dekhen kya guzre hai qatre pe guhar hone tak."
+      "Chalte raho chahe raftar dheemi ho,",
+      "Ruk jaane se manzil kabhi qareeb nahi aati."
     ]
   },
   {
     "id": 115,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Chaaraa-saazon ki chaaraa-saazi se,",
-      "Dard barhtaa gaya dawa ki tarah."
+      "Is gali ne ye sun ke sabr kiya,",
+      "Jaane waale yahaan ke the hi nahi."
     ]
   },
   {
     "id": 116,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Koshish",
     "lines": [
-      "Sab kahaan kuchh laalaa o gul mein numaayaan ho gaeen,",
-      "Khaak mein kya soorten hongi jo pinhaan ho gaeen."
+      "Sau baar gir kar bhi uthna seekho,",
+      "Ek koshish saari kahani badal sakti hai."
     ]
   },
   {
     "id": 117,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Hum ajab hain ki apne baare mein,",
-      "Kuchh bhi kahte hue jhijhakte hain."
+      "Na tha kuchh to khuda tha kuchh na hota to khuda hota,",
+      "Duboya mujh ko hone ne na hota main to kya hota."
     ]
   },
   {
     "id": 118,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Umeed",
     "lines": [
-      "Yaad thin hum ko bhi rangaa-rang bazm-aaraaiyaan,",
-      "Lekin ab naqsh o nigaar-e-taaq-e-nisyaan ho gaeen."
+      "Apne dil mein umeed ki shama jalaye rakho,",
+      "Kaali raat ke baad hi savera aata hai."
     ]
   },
   {
     "id": 119,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Tu jo har roz nae husn pe mar jaata hai,",
-      "Tu btaaegaa mujhe ishq hai kya chiz miyaan."
+      "Zakhm jo tum ne diya tha wo bhar gaya,",
+      "Ab koi doosra naya zakhm dijiye."
     ]
   },
   {
     "id": 120,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Jeet",
     "lines": [
-      "Nind us ki hai dimaagh us ka hai raaten us ki hain,",
-      "Jis ke baazoo par tiri zulf-e-rsaa preshaan ho gayi."
+      "Shikayat kam aur kaam zyada karo,",
+      "Yahi aage badhne ka sabse sachcha mantra hai."
     ]
   },
   {
     "id": 121,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Main bhi kitna ajeeb hoon na ki bas,",
-      "Khud ko barbaad kar ke hanstaa hoon."
+      "Koi ummeed bar nahi aati,",
+      "Koi soorat nazar nahi aati."
     ]
   },
   {
     "id": 122,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Zindagi",
     "lines": [
-      "Hum muwahhid hain hmaaraa kesh hai tark-e-rusoom,",
-      "Millten jab mit gaeen ajzaa-e-eemaan ho gaeen."
+      "Khush rehna seekho har haal mein,",
+      "Rone se kabhi halat nahi badalte."
     ]
   },
   {
     "id": 123,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Tere aane ki kya ummeed karein,",
-      "Hum to khud apne ghar nahi rahte."
+      "Be-qaraari si be-qaraari hai,",
+      "Wasl hai aur firaaq taari hai."
     ]
   },
   {
     "id": 124,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Hausla",
     "lines": [
-      "Aate hain ghaib se ye mazaameen khayaal mein,",
-      "'Ghalib' srir-e-khaamaa nwaa-e-srosh hai."
+      "Aasmaan chhoona chahte ho agar,",
+      "To zameen par pair mazboot rakhna seekho."
     ]
   },
   {
@@ -1039,22 +1164,25 @@
     "lines": [
       "Yaad hai ab bhi wo pahli mulaaqaat humein,",
       "Tum ne dekha tha magar baat nahi ki hum se."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 126,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Phir mujhe didaa-e-tar yaad aaya,",
-      "Dil jigar tashn-e-fariyaad aaya."
+      "Aage aati thi haal-e-dil pe hansi,",
+      "Ab kisi baat par nahi aati."
     ]
   },
   {
     "id": 127,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Mehnat",
     "lines": [
-      "Dil ka ujarnaa koi haadsaa nahi 'Jaun',",
-      "Ye to basti hai roz ujarti hai."
+      "Kismat unhi ka saath deti hai,",
+      "Jo apni mehnat se kismat likhte hain."
     ]
   },
   {
@@ -1063,78 +1191,88 @@
     "lines": [
       "Dam liya tha na qayaamat ne hnooz,",
       "Phir tiraa waqt-e-safar yaad aaya."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 129,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Tere jaane se kuchh nahi badlaa,",
-      "Dhoop waise hi hai hawa wahi hai."
+      "Jo bhi aata hai saamne mere,",
+      "Us mein ek baat teri hoti hai."
     ]
   },
   {
     "id": 130,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Kamyabi",
     "lines": [
-      "Zindagi yoon bhi guzar hi jaati,",
-      "Kyun tiraa raahguzar yaad aaya."
+      "Sabse bada badla yahi hota hai,",
+      "Khud ko itna kaamyab bana lena."
     ]
   },
   {
     "id": 131,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Mujh ko ab koi aarzoo na rahi,",
-      "Aarzoo bhi to ek blaa hi thi."
+      "Jaanta hoon sawaab-e-taat o zuhad,",
+      "Par tabiyat idhar nahi aati."
     ]
   },
   {
     "id": 132,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Sabr",
     "lines": [
-      "Koi wiraani si wiraani hai,",
-      "Dasht ko dekh ke ghar yaad aaya."
+      "Gusse aur jaldi mein liye faisle,",
+      "Aksar pachtawe ke siva kuch nahi dete."
     ]
   },
   {
     "id": 133,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Hum ne us ko khuda bnaa daalaa,",
-      "Jo miraa hum-safar bhi ho na saka."
+      "Mujh ko paane ki aarzoo na karo,",
+      "Main wo saaya hoon jo kabhi na mila."
     ]
   },
   {
     "id": 134,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Lakshya",
     "lines": [
-      "Main ne majnoon pe larakapan mein 'Asad',",
-      "Sang uthaaya tha ki sar yaad aaya."
+      "Har din apne maqsad ke kareeb jaao,",
+      "Chahe sirf ek hi qadam aage kyun na badho."
     ]
   },
   {
     "id": 135,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Saare waade wafa kiye us ne,",
-      "Ek meraa hi chhod kar jaana."
+      "Hai kuchh aisi hi baat jo chup hoon,",
+      "Varna kya baat kar nahi aati."
     ]
   },
   {
     "id": 136,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Sapne",
     "lines": [
-      "Ibn-e-marayam hua kare koi,",
-      "Mere dukh ki dawa kare koi."
+      "Khuli aankhon se sapne dekho,",
+      "Aur unhe poora karne mein jaan laga do."
     ]
   },
   {
     "id": 137,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Kitne chehron pe khaak daali hai,",
-      "Jab kahin jaa ke ek ghazal nikli."
+      "Kitne aish udaate honge kitne itraate honge,",
+      "Jaane kaise log wo honge jo us ko bhaate honge."
     ]
   },
   {
@@ -1145,22 +1283,25 @@
       "उसने ज़िंदगी की आधी जंग तो वैसे ही जीत ली,",
       "जो नहीं झुकता किसी के अनुचित दबाव के आगे,",
       "क़िस्मत ने भी उसके कदमों की धूल चूम ली।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 139,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Himmat",
     "lines": [
-      "Sharaa o aaeen par mdaar shi,",
-      "Aise qaatil ka kya kare koi."
+      "Jo log tum par hans rahe hain aaj,",
+      "Kal wahi tumhari misaal denge."
     ]
   },
   {
     "id": 140,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Main kisi se gila nahi karta,",
-      "Mujh ko apni hi jaat kaafi hai."
+      "Ragon mein daudte phirne ke hum nahi qaayal,",
+      "Jab aankh hi se na tapka to phir lahoo kya hai."
     ]
   },
   {
@@ -1171,174 +1312,196 @@
       "हर मंज़िल को अपनी निगाहों में छुपा कर रख,",
       "वक़्त चाहे जितना भी कठिन इम्तेहान ले ले,",
       "तू अपनी जीत की उम्मीद को सीने से लगा कर रख।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 142,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Yakeen",
     "lines": [
-      "Baat par waan zbaan katti hai,",
-      "Wo kahein aur suna kare koi."
+      "Andar ki aawaaz par yakeen rakho,",
+      "Tum wahi kar sakte ho jo tumne thaan liya."
     ]
   },
   {
     "id": 143,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Wo jo kahte the kuchh nahi hoga,",
-      "Un ko dekho ki kya nahi hota."
+      "Shaayad koi naya deewana mila ho us ko,",
+      "Ab wo kis kis ko hamari kahaaniyaan sunaate honge."
     ]
   },
   {
     "id": 144,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Discipline",
     "lines": [
-      "Bak raha hoon junoon mein kya kya kuchh,",
-      "Kuchh na samjhe khuda kare koi."
+      "Anushasan wo pul hai,",
+      "Jo sapno ko haqeeqat se jodta hai."
     ]
   },
   {
     "id": 145,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Tum gaye to ye haal hai dil ka,",
-      "Jaise koi chiraagh bujh jaaye."
+      "Jala hai jism jahaan dil bhi jal gaya hoga,",
+      "Kuredte ho jo ab raakh justjoo kya hai."
     ]
   },
   {
     "id": 146,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Soch",
     "lines": [
-      "Kaun hai jo nahi hai haajat-mand,",
-      "Kis ki haajat rwaa kare koi."
+      "Samasyaon par rone ke bajaye,",
+      "Unka hal dhoondhne ki aadat daalo."
     ]
   },
   {
     "id": 147,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Zindagi ek fan hai jeene ka,",
-      "Hum ko ye fan kabhi nahi aaya."
+      "Us gali mein gaye hue mujh ko zamaana beeta,",
+      "Jaane ab log wahaan kis ko bulaate honge."
     ]
   },
   {
     "id": 148,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Waqt",
     "lines": [
-      "Kya kiya khizr ne sikandar se,",
-      "Ab kise rahnumaa kare koi."
+      "Sahi waqt ka intezaar mat karo,",
+      "Jo pal abhi haath mein hai use best banao."
     ]
   },
   {
     "id": 149,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Shauq se dil ko tor kar dekho,",
-      "Kaanch ka ghar nahi ki bikhar jaaye."
+      "Ishq par zor nahi hai ye wo aatish Ghalib,",
+      "Ki lagaaye na lage aur bujhaaye na bane."
     ]
   },
   {
     "id": 150,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Safar",
     "lines": [
-      "Jab tawaqqo hi uth gayi 'Ghalib',",
-      "Kyun kisi ka gila kare koi."
+      "Bina thake lagatar chalna hi,",
+      "Badi manzilon ko paane ka raaz hai."
     ]
   },
   {
     "id": 151,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Hum ne barbaadiyon ko sinchaa hai,",
-      "Apni tanhaaiyon ke saae mein."
+      "Dard ki intiha bhi kya hogi,",
+      "Aankh sookhi hai dil pighalta hai."
     ]
   },
   {
     "id": 152,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Koshish",
     "lines": [
-      "Zikr us pri-wash ka aur phir bayaan apna,",
-      "Ban gaya rqib aakhir tha jo raazdaan apna."
+      "Haar tab nahi hoti jab tum girte ho,",
+      "Haar tab hoti hai jab tum uthne se inkaar kar do."
     ]
   },
   {
     "id": 153,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Tum ne chaaha hi kab tha mil jaana,",
-      "Varna raaste kahaan judaa hote."
+      "Hain aur bhi duniya mein sukhan-war bahut achhe,",
+      "Kehte hain ki Ghalib ka hai andaaz-e-bayaan aur."
     ]
   },
   {
     "id": 154,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Umeed",
     "lines": [
-      "Dard-e-dil likhoon kab tak jaaoon un ko dikhlaa doon,",
-      "Ungliyaan figaar apni khaamaa khoon-chkaan apna."
+      "Muskurakar har imtehaan ka saamna karo,",
+      "Himmat ke aage har dard chhota pad jaata hai."
     ]
   },
   {
     "id": 155,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Muskuraao ki ye zamaana hai,",
-      "Rone waalon pe hansne waalaa."
+      "Ek ajab sa sukoot taari hai,",
+      "Dil mein jaise koi makaan khaali hai."
     ]
   },
   {
     "id": 156,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Jeet",
     "lines": [
-      "Ghiste ghiste paa-e-yaar par maathaa,",
-      "Ho gaya sang-e-aastaan apna."
+      "Jeetne ki zidd paal lo dil mein,",
+      "Phir koi rukawat tumhe rok nahi paayegi."
     ]
   },
   {
     "id": 157,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Hum tere baad bhi jie hain bahut,",
-      "Par wo jeena koi jeena na tha."
+      "Phir mujhe deeda-e-tar yaad aaya,",
+      "Dil jigar tashna-e-fariyaad aaya."
     ]
   },
   {
     "id": 158,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Zindagi",
     "lines": [
-      "Taa-kiye us but-e-kaafir ki sifat mein kat jaaye,",
-      "Umr bhar ka hai yahi wird-e-zbaan apna."
+      "Khud ko behtar banane mein itne vyast raho,",
+      "Ki doosron ki burai ka waqt hi na mile."
     ]
   },
   {
     "id": 159,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Khwahishon ka hujoom tha dil mein,",
-      "Ab to wiraaniyaan hi basti hain."
+      "Chaara-saazon ki chaara-saazi se,",
+      "Dard badhta gaya dawa ki tarah."
     ]
   },
   {
     "id": 160,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Hausla",
     "lines": [
-      "Hain aur bhi duniya mein sukhan-war bahut achchhe,",
-      "Kahte hain ki 'Ghalib' ka hai andaaz-e-bayaan aur."
+      "Chingari ko hawa milte hi shola banta hai,",
+      "Apne andar ki aag ko kabhi bujhne mat do."
     ]
   },
   {
     "id": 161,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Ek ajab be-dili si chhaaee hai,",
-      "Har taraf talkhiyaan smaaee hain."
+      "Zindagi yoon bhi guzar hi jaati,",
+      "Kyun tera raahguzar yaad aaya."
     ]
   },
   {
     "id": 162,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Mehnat",
     "lines": [
-      "Wo firaaq aur wo wisaal kahaan,",
-      "Wo shab-o-roz o maah-o-saal kahaan."
+      "Raat bhar jagne waale hi,",
+      "Ek din subah ka sooraj bankar chamakte hain."
     ]
   },
   {
@@ -1347,102 +1510,115 @@
     "lines": [
       "Tum mere shahar mein kabhi aao,",
       "Haal-e-dil tum ko hum sunaaenge."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 164,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Fursat-e-kaar-o-baar-e-shauq kise,",
-      "Zauq-e-nazzaaraa-e-jmaal kahaan."
+      "Main bhi kitna ajeeb hoon na ki bas,",
+      "Khud ko barbaad kar ke hansta hoon."
     ]
   },
   {
     "id": 165,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Kamyabi",
     "lines": [
-      "Hum to khud ko bhi bhool baithe hain,",
-      "Tum ko kaise talaash kar paaen."
+      "Kamyabi ka koi shortcut nahi hota,",
+      "Har seedhi ek ek karke chadhni padti hai."
     ]
   },
   {
     "id": 166,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Thi wo ek shakhs ke tasawwur se,",
-      "Ab wo raanaaee-e-khayaal kahaan."
+      "Koi wiraani si wiraani hai,",
+      "Dasht ko dekh ke ghar yaad aaya."
     ]
   },
   {
     "id": 167,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Sabr",
     "lines": [
-      "Jaane kis jurm ki saza paaen,",
-      "Hum ne to sirf pyaar maangaa tha."
+      "Khamoshi se apna kaam karte raho,",
+      "Waqt aane par duniya khud bolegi."
     ]
   },
   {
     "id": 168,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Aisa aasaan nahi lhoo rona,",
-      "Dil mein taaqat jigar mein haal kahaan."
+      "Tere aane ki kya ummeed karein,",
+      "Hum to khud apne ghar nahi rehte."
     ]
   },
   {
     "id": 169,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Lakshya",
     "lines": [
-      "Dil mein ab koi khwaab bhi na raha,",
-      "Zindagi ka jwaab bhi na raha."
+      "Bhatakne ke hazaar bahaane milenge,",
+      "Magar tum apni manzil par tike rehna."
     ]
   },
   {
     "id": 170,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Fikr-e-duniya mein sar khpaataa hoon,",
-      "Main kahaan aur ye wbaal kahaan."
+      "Ibn-e-mariyam hua kare koi,",
+      "Mere dukh ki dawa kare koi."
     ]
   },
   {
     "id": 171,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Sapne",
     "lines": [
-      "Hum ne kaanton pe paanw rakkhe hain,",
-      "Phool jab bhi kisi ne maangaa hai."
+      "Duniya kya kahegi ye mat socho,",
+      "Apne khwaabon ki keemat khud chukao."
     ]
   },
   {
     "id": 172,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Guzra 'Ghalib' jahaan se wo aalam,",
-      "Ab wo andaaz o wo kmaal kahaan."
+      "Dil ka ujadna koi haadsa nahi Jaun,",
+      "Ye to basti hai roz ujadti hai."
     ]
   },
   {
     "id": 173,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Himmat",
     "lines": [
-      "Ab to bas yaad ka shaaraa hai,",
-      "Waqt ne jo sitam utaara hai."
+      "Mushkilein isliye aati hain,",
+      "Taaki tumhe apni asli taaqat ka pata chale."
     ]
   },
   {
     "id": 174,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Diya hai dil agar us ko bashar hai kya khie,",
-      "Hua rqib to wo chaaraagar hai kya khie."
+      "Baat par waan zubaan kat-ti hai,",
+      "Wo kahein aur suna kare koi."
     ]
   },
   {
     "id": 175,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Yakeen",
     "lines": [
-      "Mujh se milne ko tum agar aao,",
-      "Apna chehra zraa chhupaa ke aana."
+      "Jahan chah hoti hai,",
+      "Wahan patharon mein bhi raah nikal aati hai."
     ]
   },
   {
@@ -1451,62 +1627,70 @@
     "lines": [
       "Zindagi apni jab is shakl se guzri 'Ghalib',",
       "Hum bhi kya yaad krenge ki khuda rakhte the."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 177,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Hum ne duniya se kuchh nahi paaya,",
-      "Ek tiraa gham hi sarmaayaa hai."
+      "Tere jaane se kuchh nahi badla,",
+      "Dhoop waise hi hai hawa wahi hai."
     ]
   },
   {
     "id": 178,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Discipline",
     "lines": [
-      "Kahoon jo haal to kahte ho muddaaa khie,",
-      "Tumhin kaho ki jo tum yoon kaho to kya khie."
+      "Badi safalta roz ke chhote sacrifices se milti hai,",
+      "Aaj ka tyag kal ki shaan banega."
     ]
   },
   {
     "id": 179,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Har mulaaqaat aakhiri samjho,",
-      "Zindagi ka bhrosaa kya keeje."
+      "Bak raha hoon junoon mein kya kya kuchh,",
+      "Kuchh na samjhe khuda kare koi."
     ]
   },
   {
     "id": 180,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Soch",
     "lines": [
-      "Na shokhi-e-bayaan par koi daad maangtaa hoon main,",
-      "Na husn-e-maa'ni-o-alfaaz par ghuroor hai."
+      "Chhote mindsets se bade results nahi aate,",
+      "Soch badi rakho aur mehnat dugni."
     ]
   },
   {
     "id": 181,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Dil ki baatein zbaan tak na gaeen,",
-      "Aankh se ashk bah gaye chupchaap."
+      "Mujh ko ab koi aarzoo na rahi,",
+      "Aarzoo bhi to ek bala hi thi."
     ]
   },
   {
     "id": 182,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Waqt",
     "lines": [
-      "Qatraa driyaa mein jo mil jaaye to driyaa ho jaaye,",
-      "Kaam achchha hai wo jis ka ki maaal achchha hai."
+      "Har bure daur ki ek expiry date hoti hai,",
+      "Bas tab tak khud ko sambhale rakhna."
     ]
   },
   {
     "id": 183,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Hum wo saae hain jo bikhar jaayein,",
-      "Dhoop jab bhi zraa si tikhi ho."
+      "Jab tawaqqo hi uth gayi Ghalib,",
+      "Kyun kisi ka gila kare koi."
     ]
   },
   {
@@ -1515,7 +1699,8 @@
     "lines": [
       "Hairat hai ki kyun rote nahi hum tere gham mein,",
       "Aankhon mein magar khoon-e-tamanna nahi hota."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 185,
@@ -1523,14 +1708,16 @@
     "lines": [
       "Tum ne samjhaa nahi kabhi hum ko,",
       "Hum ne chaaha tha toot kar tum ko."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 186,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Safar",
     "lines": [
-      "Hain kwaakib kuchh nazar aate hain kuchh,",
-      "Dete hain dhokaa ye baazigar khulaa."
+      "Akele chalne se kabhi mat daro,",
+      "Sher hamesha akela hi chalta hai."
     ]
   },
   {
@@ -1539,46 +1726,52 @@
     "lines": [
       "Zindagi bhar ka karz tha dil par,",
       "Ek nazar mein wo sab chukaa daalaa."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 188,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Aaye hai beksi-e-ishq pe rona 'Ghalib',",
-      "Kis ke ghar jaayega selaab-e-blaa mere baad."
+      "Main kisi se gila nahi karta,",
+      "Mujh ko apni hi zaat kaafi hai."
     ]
   },
   {
     "id": 189,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Koshish",
     "lines": [
-      "Muskuraahat mein dard poshidaa,",
-      "Hum saa deewana ab kahaan hoga."
+      "Galtiyon se darna chhodo,",
+      "Har galti ek naya sabak dekar jaati hai."
     ]
   },
   {
     "id": 190,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Shauq har rang rqib-e-sar-o-saamaan nikla,",
-      "Qais tasveer ke parde mein bhi uryaan nikla."
+      "Wo firaaq aur wo wisaal kahaan,",
+      "Wo shab-o-roz o maah-o-saal kahaan."
     ]
   },
   {
     "id": 191,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Umeed",
     "lines": [
-      "Roothne ka sabab nahi maaloom,",
-      "Hum mnaate hain bewajah tum ko."
+      "Ek naya din naya ujala laata hai,",
+      "Kal ki thakaan ko aaj bhool jaao."
     ]
   },
   {
     "id": 192,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Boo-e-gul naala-e-dil dood-e-chiraagh-e-mahfil,",
-      "Jo tiri bazm se nikla so preshaan nikla."
+      "Wo jo kehte the kuchh nahi hoga,",
+      "Un ko dekho ki kya nahi hota."
     ]
   },
   {
@@ -1587,62 +1780,70 @@
     "lines": [
       "Shaam dhalte hi yaad aate ho,",
       "Subh tak dil jlaae jaate ho."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 194,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Jeet",
     "lines": [
-      "Dil mein phir giryaa ne ek shor uthaaya 'Asad',",
-      "Dhuaan saa uthta hai sine se jab uthta hoon."
+      "Apne dushmano ko shabdon se nahi,",
+      "Apni kamyabi se jawaab do."
     ]
   },
   {
     "id": 195,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Hum ne tanhaaiyon se pyaar kiya,",
-      "Bhir mein jab sukoon kho baithaa."
+      "Unke dekhe se jo aa jaati hai munh par raunaq,",
+      "Wo samajhte hain ki bimaar ka haal achha hai."
     ]
   },
   {
     "id": 196,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Zindagi",
     "lines": [
-      "Nzaakat us ke lab ki kya khie,",
-      "Pankhuri ek gulaab ki si hai."
+      "Jo mil gaya uska shukriya ada karo,",
+      "Aur jo chahiye uske liye mehnat."
     ]
   },
   {
     "id": 197,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Tum mere dil ke aaine mein raho,",
-      "Varna duniya mein kaun kis ka hai."
+      "Zindagi ek fan hai jeene ka,",
+      "Hum ko ye fan kabhi nahi aaya."
     ]
   },
   {
     "id": 198,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Hausla",
     "lines": [
-      "Thi khabar garm ki 'Ghalib' ke urenge purze,",
-      "Dekhne hum bhi gaye the p tamaasha na hua."
+      "Samundar gehra ho to kya hua,",
+      "Tairna jaante ho to kinara door nahi."
     ]
   },
   {
     "id": 199,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Ek khamosh saa taaalluq tha,",
-      "Baat lafzon mein kyun byaan karein."
+      "Qatra dariya mein jo mil jaaye to dariya ho jaaye,",
+      "Kaam achha hai wo jis ka ki maaal achha hai."
     ]
   },
   {
     "id": 200,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Mehnat",
     "lines": [
-      "Taa-phir na intezaar mein nind aaye umr bhar,",
-      "Aane ka ahad kar gaye aaye jo khwaab mein."
+      "Kalam aur mehnat par bharosa rakho,",
+      "Ye dono kabhi insaan ko mayoos nahi karte."
     ]
   },
   {
@@ -1651,126 +1852,142 @@
     "lines": [
       "Hum ne har zakhm ko chhupaa rakkhaa,",
       "Tum ne har dard ko ayaan samjhaa."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 202,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Ghalib chhuti sharaab par ab bhi kabhi kabhi,",
-      "Pitaa hoon roz-e-abr o shab-e-maahtaab mein."
+      "Tum ne chaaha hi kab tha mil jaana,",
+      "Varna raaste kahaan judaa hote."
     ]
   },
   {
     "id": 203,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Kamyabi",
     "lines": [
-      "Aansuon ka koi shumaar nahi,",
-      "Dil pe ab koi ikhtiyaar nahi."
+      "Uchaai par pahunchne ke baad bhi,",
+      "Apne pair hamesha zameen par rakho."
     ]
   },
   {
     "id": 204,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Lab-e-khamosh se afshaan hoga,",
-      "Raaz har rang mein paidaa hoga."
+      "Hai bas-ki har ek unke ishaare mein nishaan aur,",
+      "Karte hain mohabbat to guzarta hai gumaan aur."
     ]
   },
   {
     "id": 205,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Sabr",
     "lines": [
-      "Mujh ko aawaara kahne waalon suno,",
-      "Main ne khud ko tlaashnaa chaaha."
+      "Patthar bhi paani ki maar se toot jaata hai,",
+      "Bas lagatar mehnati bane raho."
     ]
   },
   {
     "id": 206,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Shama bujhti hai to us mein se dhuaan uthta hai,",
-      "Shola-e-ishq siyah-posh hua mere baad."
+      "Hum tere baad bhi jiye hain bahut,",
+      "Par wo jeena koi jeena na tha."
     ]
   },
   {
     "id": 207,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Lakshya",
     "lines": [
-      "Raaste bhar wo saath chaltaa raha,",
-      "Manzil aayi to chhod kar bhaagaa."
+      "Ek kaam par poora focus lagao,",
+      "Bikhri hui roshni kabhi aag nahi lagati."
     ]
   },
   {
     "id": 208,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Khoon ho kar bah gaya dil aasteen ke raaste,",
-      "Pech-o-taab-e-ishq ka ye maajra bhi khoob hai."
+      "Nazaakat us ke lab ki kya kahiye,",
+      "Pankhudi ek gulaab ki si hai."
     ]
   },
   {
     "id": 209,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Sapne",
     "lines": [
-      "Dil jo toota to aawaaz na aayi,",
-      "Shahar saaraa tha be-khabar meraa."
+      "Apni neend aur chain ko sapno par vaar do,",
+      "Ek din wahi sapne tumhe sukoon denge."
     ]
   },
   {
     "id": 210,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Tamanna ka doosraa qadam kya tha,",
-      "Ki hum ne dasht ko ek naqsh-e-paa paaya."
+      "Khwahishon ka hujoom tha dil mein,",
+      "Ab to wiraaniyaan hi basti hain."
     ]
   },
   {
     "id": 211,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Himmat",
     "lines": [
-      "Hum ne chaaha tha ek diya jalnaa,",
-      "Toofaan aaya to sab bujhaa daalaa."
+      "Kanton par chalne ki aadat daal lo,",
+      "Phoolon ke baag mein wahi pahunchte hain."
     ]
   },
   {
     "id": 212,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Dahar mein naqsh-e-wafa wajh-e-tasalli na hua,",
-      "Yaani ye silsilaa bhi baais-e-hairaani raha."
+      "Thi khabar garm ki Ghalib ke udenge purze,",
+      "Dekhne hum bhi gaye the pe tamaasha na hua."
     ]
   },
   {
     "id": 213,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Yakeen",
     "lines": [
-      "Tum bhi shaayad badal gaye hoge,",
-      "Waqt ne jab rukh mor kar dekha."
+      "Tumhare andar wo sab kuch hai,",
+      "Jo tumhe duniya se alag bana sakta hai."
     ]
   },
   {
     "id": 214,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Husn aur ishq donon hain be-qaraar yahaan,",
-      "Ek ko jalne ka maza ek ko jlaane ka shauq."
+      "Hum to khud ko bhi bhool baithe hain,",
+      "Tum ko kaise talaash kar paayein."
     ]
   },
   {
     "id": 215,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Discipline",
     "lines": [
-      "Zindagi ka ye kaisaa melaa hai,",
-      "Har koi bhir mein akela hai."
+      "Subah jaldi uthne ki aadat,",
+      "Tumhe auron se do kadam aage rakhti hai."
     ]
   },
   {
     "id": 216,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Ho chuke 'Ghalib' blaaen sab tmaam,",
-      "Ek noore-muhabbat rah gaya so bhi khamosh."
+      "Dil hi to hai na sang-o-khisht dard se bhar na aaye kyun,",
+      "Royenge hum hazaar baar koi humein sataaye kyun."
     ]
   },
   {
@@ -1779,22 +1996,25 @@
     "lines": [
       "Hum ne gham ko ghazal bnaayaa hai,",
       "Dard ko dil mein hi chhupaayaa hai."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 218,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Soch",
     "lines": [
-      "Be-khudi be-sabab nahi 'Ghalib',",
-      "Kuchh to hai jis ki parda-daari hai."
+      "Negative logon se doori bana kar rakho,",
+      "Achhi sangat insaan ki kismat badal deti hai."
     ]
   },
   {
     "id": 219,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Baat nikli to door tak phunchi,",
-      "Hum ne chaaha tha raaz hi rahta."
+      "Jaane kis jurm ki saza paayein,",
+      "Hum ne to sirf pyaar maanga tha."
     ]
   },
   {
@@ -1805,214 +2025,241 @@
       "ऊँच-नीच तो सिर्फ़ समाज का बनाया हुआ भ्रम है,",
       "जो मानवता और सेवा को अपना धर्म मान लेते हैं,",
       "उनका हर एक क़दम इस धरती का सबसे बड़ा उपकार है।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 221,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Waqt",
     "lines": [
-      "Qatraa apna bhi haqeeqat mein hai driyaa lekin,",
-      "Hum ko taqlid-e-tnuk-zarfi-e-mansoor nahi."
+      "Waqt ki qadar karna seekho,",
+      "Jo waqt ko barbaad karta hai waqt use mita deta hai."
     ]
   },
   {
     "id": 222,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Koi hamdam na koi chaaraagar,",
-      "Zindagi kat rahi hai yoon hi magar."
+      "Be-khudi be-sabab nahi Ghalib,",
+      "Kuchh to hai jis ki parda-daari hai."
     ]
   },
   {
     "id": 223,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Safar",
     "lines": [
-      "Har qadam doori-e-manzil hai numaayaan mujh se,",
-      "Meri raftaar se bhaage hai byaabaan mujh se."
+      "Rasta kathin hai to samajh jaao,",
+      "Manzil bahut khaas hone waali hai."
     ]
   },
   {
     "id": 224,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Hum ne duniya ko alwida kah kar,",
-      "Apni tanhai ko gle lgaayaa."
+      "Dil mein ab koi khwaab bhi na raha,",
+      "Zindagi ka jawaab bhi na raha."
     ]
   },
   {
     "id": 225,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Koshish",
     "lines": [
-      "Wahashat-e-aatish-e-dil se shab-e-tanhai mein,",
-      "Soorat-e-dood raha saaya gurezaan mujh se."
+      "Aakhiri saans tak haar mat maano,",
+      "Kya pata agli koshish hi jeet ban jaaye."
     ]
   },
   {
     "id": 226,
-    "tag": "Jaun Elia",
-    "lines": [
-      "Tum jo aao to bahaar aa jaaye,",
-      "Varna gulshan bhi wiraanaa lge."
-    ]
-  },
-  {
-    "id": 227,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Gham agarche jaan-gudaaz hai par kahaan bchoon ki dil,",
+      "Gham agarche jaan-gudaaz hai par kahaan bachoon ki dil,",
       "Gham-e-ishq gar na hota gham-e-rozgaar hota."
     ]
   },
   {
+    "id": 227,
+    "category": "motivation",
+    "tag": "Umeed",
+    "lines": [
+      "Har toota hua patta bhi ye sikhata hai,",
+      "Naye patte aane ke liye purana jhadna zaroori hai."
+    ]
+  },
+  {
     "id": 228,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Dil ki basti mein sannaata hai,",
-      "Jaane kis khwaab ka ye pahraa hai."
+      "Hum ne duniya se kuchh nahi paaya,",
+      "Ek tera gham hi sarmaaya hai."
     ]
   },
   {
     "id": 229,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Jeet",
     "lines": [
-      "Na-kardaa gunaahon ki bhi hasrat ki mile daad,",
-      "Yaarab agar in kardaa gunaahon ki saza hai."
+      "Khud ko itna kabil bana lo,",
+      "Ki log tumhare saath khade hone ko tarsein."
     ]
   },
   {
     "id": 230,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Hum ne har lamha guzaara yoon,",
-      "Jaise sdiyon ka karz utaara ho."
+      "Chahiye achhon ko jitna chahiye,",
+      "Ye agar chaahein to phir kya chahiye."
     ]
   },
   {
     "id": 231,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Zindagi",
     "lines": [
-      "Paanw toota tha magar dil mein safar baaqi tha,",
-      "Shauq aawaara raha gardish-e-dauraan ki tarah."
+      "Doosron ko khush karne mein khud ko mat khona,",
+      "Ye zindagi tumhari hai ise shaan se jiyo."
     ]
   },
   {
     "id": 232,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Tere kooche se jab bhi guzre hain,",
-      "Saae apne bhi hum se bichhre hain."
+      "Har mulaaqaat aakhiri samjho,",
+      "Zindagi ka bharosa kya kijiye."
     ]
   },
   {
     "id": 233,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Hausla",
     "lines": [
-      "Chaahie achchhon ko jitnaa chaahie,",
-      "Ye agar chaahen to phir kya chaahie."
+      "Aandhiyon se keh do apni aukaat mein rahein,",
+      "Hum pankhon se nahi hauslon se udaan bharte hain."
     ]
   },
   {
     "id": 234,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Aashiqi ka ye kaisaa anjaam hua,",
-      "Dil jo jitaa tha wo nilaam hua."
+      "Hum ko un se wafa ki hai ummeed,",
+      "Jo nahi jaante wafa kya hai."
     ]
   },
   {
     "id": 235,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Mehnat",
     "lines": [
-      "Sohabat-e-rindaan se gar baaz aaya 'Ghalib' tu shi,",
-      "Be-dili se zindagi ka lutf phir kaise mile."
+      "Hunar aur mehnat ka mel jab hota hai,",
+      "Tab itihaas ke naye panne likhe jaate hain."
     ]
   },
   {
     "id": 236,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Mujh ko be-gaangi pasand aayi,",
-      "Jab taaalluq mein aag lag baithi."
+      "Dil ki baatein zubaan tak na gayin,",
+      "Aankh se ashk beh gaye chupchaap."
     ]
   },
   {
     "id": 237,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Kamyabi",
     "lines": [
-      "Hum se bad-zauqi-e-arbaab-e-jahaan kya khie,",
-      "Sher wo poochhte hain jis mein koi baat na ho."
+      "Kamyab log faisle lete hain,",
+      "Aur phir unhe sahi saabit karte hain."
     ]
   },
   {
     "id": 238,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Hum ne ummeed ka chiraagh bujhaa kar,",
-      "Raat ke sannaate ko apna liya."
+      "Jaan di di hui usi ki thi,",
+      "Haq to yoon hai ki haq ada na hua."
     ]
   },
   {
     "id": 239,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Sabr",
     "lines": [
-      "Hairat-e-ishq se patthar bhi pighal jaate hain,",
-      "Dil wo aaina hai jis mein koi parchhaaeen nahi."
+      "Sabr ka matlab haath par haath rakhna nahi,",
+      "Balki bharose ke saath mehnat karte rehna hai."
     ]
   },
   {
     "id": 240,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Rooth jaane pe jo mnaae nahi,",
-      "Us se phir kaisi aarzoo keeje."
+      "Muskuraahat mein dard poshida,",
+      "Hum sa deewana ab kahaan hoga."
     ]
   },
   {
     "id": 241,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Lakshya",
     "lines": [
-      "Hawas ko hai nishaat-e-kaar-kiya kya,",
-      "Na ho marna to jeene ka maza kya."
+      "Jitna bada tumhara goal hoga,",
+      "Utni hi chhoti duniya ki baatein lagengi."
     ]
   },
   {
     "id": 242,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Hum to kaaghaz ki naaw jaise the,",
-      "Mauj aayi to doob kar rah gaye."
+      "Dil se teri nigaah jigar tak utar gayi,",
+      "Donon ko ek ada mein razaamand kar gayi."
     ]
   },
   {
     "id": 243,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Sapne",
     "lines": [
-      "Tijaarat ban gayi hai zindagi ab,",
-      "Wafa ki justjoo be-faaydaa hai."
+      "Apne maa baap ke sapno ko yaad rakho,",
+      "Isse badi koi prerna nahi hoti."
     ]
   },
   {
     "id": 244,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Tum ne dekha tha sirf chehra miraa,",
-      "Dil ke andar ki aag na dekhi."
+      "Roothne ka sabab nahi maaloom,",
+      "Hum manaate hain bewajah tum ko."
     ]
   },
   {
     "id": 245,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Himmat",
     "lines": [
-      "Dil se tiri nigaah jigar tak utar gayi,",
-      "Donon ko ek ada mein rzaamand kar gayi."
+      "Toot kar bikharne waale kamzor hote hain,",
+      "Majboot log to khud ko phir se gadh lete hain."
     ]
   },
   {
     "id": 246,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Zindagi kis mor pe laa ke chhoregi,",
-      "Hum ne har mor pe tujhe chaaha."
+      "Tang-dasti agar na ho Ghalib,",
+      "Tandurusti hazaar neamat hai."
     ]
   },
   {
@@ -2021,46 +2268,52 @@
     "lines": [
       "Wo aaye ghar mein humaare khuda ki qudarat hai,",
       "Kabhi hum un ko kabhi apne ghar ko dekhte hain."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 248,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Yakeen",
     "lines": [
-      "Hum ne lafzon mein dard boyaa tha,",
-      "Shayari ki fasal ktaaee hai."
+      "Bhagwan usi ki madad karta hai,",
+      "Jo khud apni madad karne ke liye uthta hai."
     ]
   },
   {
     "id": 249,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Zamaana sakht kam-aazaar hai b-jaan-e-'Asad',",
-      "Wisaal-e-yaar ke din kam hain intezaar bahut."
+      "Tum mere dil ke aaine mein raho,",
+      "Varna duniya mein kaun kis ka hai."
     ]
   },
   {
     "id": 250,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Discipline",
     "lines": [
-      "Tiri aankhon ki be-rukhi kah gayi,",
-      "Hum tere dil mein ab nahi rahte."
+      "Apne wadon ke pakke bano,",
+      "Khaas kar un wadon ke jo khud se kiye hain."
     ]
   },
   {
     "id": 251,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Nazar lge na kahin us ke dast-o-baazoo ko,",
-      "Ye log kyun mere zakhm-e-jigar ko dekhte hain."
+      "Raat pi may to subah ko tauba kar li,",
+      "Rind ke rind rahe haath se jannat na gayi."
     ]
   },
   {
     "id": 252,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Soch",
     "lines": [
-      "Tanha rahne ka faaydaa ye hai,",
-      "Koi dil tor kar nahi jaata."
+      "Zindagi ko bojh nahi ek mauka samjho,",
+      "Har mushkil mein ek naya raaz chhupa hai."
     ]
   },
   {
@@ -2071,70 +2324,79 @@
       "हर मुश्किल लक्ष्य भी बेहद सरल हो जाता है,",
       "जो अपने मन के घोड़े को साध लेता है,",
       "वो ज़िंदगी के हर मोड़ पर जीत जाता है।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 254,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Hum ko un se wafa ki hai ummeed,",
-      "Jo nahi jaante wafa kya hai."
+      "Aansuon ka koi shumaar nahi,",
+      "Dil pe ab koi ikhtiyaar nahi."
     ]
   },
   {
     "id": 255,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Waqt",
     "lines": [
-      "Hum ne har rasm ko nibhaa daalaa,",
-      "Zindagi ne magar dgaa ki hai."
+      "Aaj jo waqt tum seekhne mein laga rahe ho,",
+      "Kal wahi tumhe auro se behtar banayega."
     ]
   },
   {
     "id": 256,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Haan bhlaa kar tiraa bhlaa hoga,",
-      "Aur darwesh ki sada kya hai."
+      "Yaad-e-maazi azaab hai ya rab,",
+      "Chheen le mujh se haafiza mera."
     ]
   },
   {
     "id": 257,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Safar",
     "lines": [
-      "Tum jo hanste ho mahfilon mein sanam,",
-      "Hum akele mein ashk pite hain."
+      "Har mod par log saath chhod sakte hain,",
+      "Magar tumhara hunar hamesha saath rahega."
     ]
   },
   {
     "id": 258,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Jaan di di hui usi ki thi,",
-      "Haq to yoon hai ki haq ada na hua."
+      "Dil jo toota to aawaaz na aayi,",
+      "Shahar saara tha be-khabar mera."
     ]
   },
   {
     "id": 259,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Koshish",
     "lines": [
-      "Shauq ka rang jab utarne lgaa,",
-      "Aaina bhi mujhe praayaa lgaa."
+      "Rukawatein sirf unhe dikhti hain,",
+      "Jinki nazar manzil se hat jaati hai."
     ]
   },
   {
     "id": 260,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Zakhm gar dab gaya lhoo na thmaa,",
-      "Kaam gar ruk gaya rwaa na hua."
+      "Dard jab dil mein machalne lage to gaa lete hain,",
+      "Hum wo shaayar hain jo ashkon ko chhupa lete hain."
     ]
   },
   {
     "id": 261,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Umeed",
     "lines": [
-      "Hum ne khud se bhi kinaaraa kar liya,",
-      "Jab zmaane ne be-rukhi kar di."
+      "Kabhi himmat mat haarna mere dost,",
+      "Sabse badi chabi aksar aakhiri hoti hai."
     ]
   },
   {
@@ -2143,7 +2405,8 @@
     "lines": [
       "Rhie ab aisi jagah chal kar jahaan koi na ho,",
       "Hum-sukhan koi na ho aur hum-zbaan koi na ho."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 263,
@@ -2153,46 +2416,52 @@
       "मगर अभ्यास से हर काम आसान होता चला जाता है,",
       "जो पहला क़दम उठाने की हिम्मत दिखा देते हैं,",
       "रास्ता ख़ुद उनके क़दमों में बिछता चला जाता है।"
-    ]
+    ],
+    "category": "motivation"
   },
   {
     "id": 264,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Tere waade ka kya hua pyaare,",
-      "Hum to baithe hain intezaar lie."
+      "Tum bhi shaayad badal gaye hoge,",
+      "Waqt ne jab rukh mod kar dekha."
     ]
   },
   {
     "id": 265,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Jeet",
     "lines": [
-      "Be-dar-o-diwaar saa ek ghar bnaayaa chaahie,",
-      "Koi hamsaayaa na ho aur paasbaan koi na ho."
+      "Duniya ko badalne se pehle,",
+      "Apni subah aur apni soch badalna seekho."
     ]
   },
   {
     "id": 266,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Dil ke zakhmon ko mat kuredo tum,",
-      "Ye wo shole hain jo bharak jaayein."
+      "Hoga koi aisa bhi ki jo Ghalib ko na jaane,",
+      "Shaayar to wo achha hai pe badnaam bahut hai."
     ]
   },
   {
     "id": 267,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Zindagi",
     "lines": [
-      "Prie gar bimaar to koi na ho timaardaar,",
-      "Aur agar dam tor den to nauhaa-khwaan koi na ho."
+      "Kam bolo aur zyada kar ke dikhao,",
+      "Duniya sunne se zyada dekhne par yakeen karti hai."
     ]
   },
   {
     "id": 268,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Hum ne har ashk ko chhupaayaa yoon,",
-      "Jaise moti hon sip mein pinhaan."
+      "Zindagi ka ye kaisa mela hai,",
+      "Har koi bheed mein akela hai."
     ]
   },
   {
@@ -2201,54 +2470,61 @@
     "lines": [
       "Kaawish-e-kaar-e-jahaan se dil preshaan hi raha,",
       "Ye wo kashti hai ki toofaan mein rwaani na mili."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 270,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Hausla",
     "lines": [
-      "Tum gaye to ye dil bhi so gaya hai,",
-      "Jaise basti mein raat taari ho."
+      "Jab bojh kandhon par badh jaaye,",
+      "Samajh lena ab mazboot banne ka waqt hai."
     ]
   },
   {
     "id": 271,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Aabroo kya khaak us gul ki jo gulshan mein rahe,",
-      "Guftagu us husn ki achchhi jo pardon mein rahe."
+      "Mujh tak kab un ki bazm mein aata tha daur-e-jaam,",
+      "Saqi ne kuchh mila na diya ho sharaab mein."
     ]
   },
   {
     "id": 272,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Mehnat",
     "lines": [
-      "Zindagi ke safar mein tanhai,",
-      "Sabse sachchi rfiq nikli hai."
+      "Chhoti si chot se rukne waale,",
+      "Bade muqaam kabhi haasil nahi karte."
     ]
   },
   {
     "id": 273,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Hasarten jitni bhi thin sab khaak mein mil hi gaeen,",
-      "Ek yahi hasrat rahi ki zindagi kya chiz thi."
+      "Baat nikli to door tak pahunchi,",
+      "Hum ne chaaha tha raaz hi rehta."
     ]
   },
   {
     "id": 274,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Kamyabi",
     "lines": [
-      "Hum ne deewangi mein jo khoyaa,",
-      "Hosh waalon ko kya khabar us ki."
+      "Safalta unhi ke ghar mehmaan banti hai,",
+      "Jo mehnat ka darwaza hamesha khula rakhte hain."
     ]
   },
   {
     "id": 275,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Yaad-e-maazi azaab hai ya rab,",
-      "Chhin le mujh se haafizaa meraa."
+      "Hue tum dost jis ke,",
+      "Dushman us ka aasmaan kyun ho."
     ]
   },
   {
@@ -2257,42 +2533,39 @@
     "lines": [
       "Tiri tasveer dekh kar dil ne,",
       "Dard ka ek nyaa jahaan kholaa."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 277,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Sabr",
     "lines": [
-      "Jo naqsh tha wo mit gaya jo rang tha wo ur gaya,",
-      "Mere junoon ka aaina ghubaar se bhar gaya."
+      "Heera banne ke liye koyla ko bhi,",
+      "Bari aag aur dabav se guzarna padta hai."
     ]
   },
   {
     "id": 278,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Hum ko ruswaaiyaan milin tohfe mein,",
-      "Hum ne jab bhi wafa ka naam liya."
+      "Dil ki basti mein sannaata hai,",
+      "Jaane kis khwaab ka ye pehra hai."
     ]
   },
   {
     "id": 279,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Lakshya",
     "lines": [
-      "Bandgi mein bhi wo aazaada o khud-bin hain ki hum,",
-      "Ulte phir aaye dar-e-kaaba agar waa na hua."
+      "Apna kal aaj se behtar banana hai,",
+      "Bas yahi ek zidd roz subah yaad rakho."
     ]
   },
   {
     "id": 280,
-    "tag": "Jaun Elia",
-    "lines": [
-      "Baat itni si thi ki tum na mile,",
-      "Aur sdiyon ka gham hua haasil."
-    ]
-  },
-  {
-    "id": 281,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
       "Sabr ki daad koi de to hum us ke ho jaayein,",
@@ -2300,11 +2573,21 @@
     ]
   },
   {
+    "id": 281,
+    "category": "motivation",
+    "tag": "Sapne",
+    "lines": [
+      "Khwaabon ke pankh tabhi kaam aate hain,",
+      "Jab unme bharose ki udaan ho."
+    ]
+  },
+  {
     "id": 282,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Hum ne shishe ke dil bnaae the,",
-      "Patthron ke nagar mein rah kar bhi."
+      "Tere kooche se jab bhi guzre hain,",
+      "Saaye apne bhi hum se bichhde hain."
     ]
   },
   {
@@ -2313,94 +2596,106 @@
     "lines": [
       "Ghalat hai jazbaa-e-dil ka asar na ho 'Ghalib',",
       "Nazar jhuki hai to kuchh baat dil mein thahri hai."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 284,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Himmat",
     "lines": [
-      "Tere chehre ki raushni ke binaa,",
-      "Har sweraa siyah lgaa mujh ko."
+      "Darwaza khatkhatane se nahi khulta to,",
+      "Apna raasta khud tod kar banana seekho."
     ]
   },
   {
     "id": 285,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Dard jab dil mein machalne lge to gaa lete hain,",
-      "Hum wo shaayar hain jo ashkon ko chhupaa lete hain."
+      "Mohabbat mein nahi hai farq jeene aur marne ka,",
+      "Usi ko dekh kar jeete hain jis kaafir pe dam nikle."
     ]
   },
   {
     "id": 286,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Yakeen",
     "lines": [
-      "Shaam aayi to phir tiri yaaden,",
-      "Dil ke darwaaze khatakhtaane lgin."
+      "Jitna khud par shak karoge,",
+      "Utna hi manzil se door hote jaoge."
     ]
   },
   {
     "id": 287,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Wafa kaisi kahaan ka ishq jab sar phornaa thahraa,",
-      "To phir ai sang-dil teraa hi sang-e-aastaan kyun ho."
+      "Rooth jaane pe jo manaaye nahi,",
+      "Us se phir kaisi aarzoo kijiye."
     ]
   },
   {
     "id": 288,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Discipline",
     "lines": [
-      "Hum ne tanhai ko sanwaaraa hai,",
-      "Teri yaadon ke phool chun chun kar."
+      "Focus aur regularity do aise hathiyaar hain,",
+      "Jo kisi bhi talent ko peeche chhod sakte hain."
     ]
   },
   {
     "id": 289,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Qafas mein mujh se roodaad-e-chaman kahte na dar hamdam,",
-      "Giri hai jis pe kal bijli wo meraa aashiyaan kyun ho."
+      "Nikalna khuld se aadam ka sunte aaye hain lekin,",
+      "Bahut be-aabroo hokar tere kooche se hum nikle."
     ]
   },
   {
     "id": 290,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Soch",
     "lines": [
-      "Mujh se parhez karne waale sun,",
-      "Teraa saaya bhi meraa deewana hai."
+      "Jo log tumhe kamzor samajhte hain,",
+      "Unhe apni taraqqi se hairaan kar do."
     ]
   },
   {
     "id": 291,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Ye fitnaa aadmi ki khaanaa-wiraani ko kya kam hai,",
-      "Hue tum dost jis ke dushman us ka aasmaan kyun ho."
+      "Tanha rehne ka faayda ye hai,",
+      "Koi dil tod kar nahi jaata."
     ]
   },
   {
     "id": 292,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Waqt",
     "lines": [
-      "Hum ne har dard ko dua samjhaa,",
-      "Jo tere dast-e-naaz se aaya."
+      "Har din tumhare paas chaubis ghante hain,",
+      "Faisla tumhara hai unhe sona banana hai ya khona."
     ]
   },
   {
     "id": 293,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Nikahat-e-zulf se mahki hai shab-e-taar apni,",
-      "Subh ka rang lie phirti hai guftaar apni."
+      "Khuda ke waaste parda na kaabe se utha zaahid,",
+      "Kahin aisa na ho yaan bhi wahi kaafir sanam nikle."
     ]
   },
   {
     "id": 294,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Safar",
     "lines": [
-      "Zindagi ki kitaab ke panne,",
-      "Hawa ke jhonke uraa ke le jaate hain."
+      "Zindagi ek kitab hai,",
+      "Har mushkil uska ek naya adhyay likhti hai."
     ]
   },
   {
@@ -2409,38 +2704,43 @@
     "lines": [
       "Mile jo fursat to sun le zraa fsaanaa-e-dil,",
       "Bahut dinon mein bni hai ye baat yaar apni."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 296,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Tiri mahfil se uth ke aaye hain,",
-      "Apne wiraane ko sjaane hum."
+      "Tum jo hanste ho mehfilon mein sanam,",
+      "Hum akele mein ashk peete hain."
     ]
   },
   {
     "id": 297,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Koshish",
     "lines": [
-      "Shauq ka rang badaltaa hai zmaane ke saath,",
-      "Hum wahi rind rahe saagar o minaa ke saath."
+      "Shuruat hamesha chhoti hoti hai,",
+      "Magar lagan use aasmaan tak le jaati hai."
     ]
   },
   {
     "id": 298,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Hum ne khushboo ki tarah chaaha tujhe,",
-      "Tu hawa ki tarah uraa daalaa."
+      "Hum hain mushtaaq aur wo bezaar,",
+      "Ya ilaahi ye maajra kya hai."
     ]
   },
   {
     "id": 299,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Umeed",
     "lines": [
-      "Mujh tak kab un ki bazm mein aata tha daur-e-jaam,",
-      "Saqi ne kuchh milaa na diya ho sharaab mein."
+      "Jahan himmat tootne lage,",
+      "Wahan bas ek qadam aur chal kar dekhna."
     ]
   },
   {
@@ -2449,7 +2749,8 @@
     "lines": [
       "Dard ka saaz chhertaa hai dil,",
       "Jab bhi tanhai muskuraati hai."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 301,
@@ -2457,94 +2758,106 @@
     "lines": [
       "Jo dil pe guzarti hai wo sab jaante hain hum,",
       "Aankhon se gire ashk to pahchaante hain hum."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 302,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Hum ne lafzon mein aag bhar di hai,",
-      "Parhne waale sulag na jaayein kahin."
+      "Tere waade ka kya hua pyaare,",
+      "Hum to baithe hain intezaar liye."
     ]
   },
   {
     "id": 303,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Jeet",
     "lines": [
-      "Tpish se dil ki har ek boond khoon banti gayi,",
-      "Mohabbat ek saza thi jo fzoon banti gayi."
+      "Jo kal tak naamumkin lagta tha,",
+      "Wahi aaj tumhari aadat ban sakta hai."
     ]
   },
   {
     "id": 304,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Tere bichharne ka ranj apni jagah,",
-      "Zindagi ka mlaal apni jagah."
+      "Jab ki tujh bin nahi koi maujood,",
+      "Phir ye hangama ai khuda kya hai."
     ]
   },
   {
     "id": 305,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Zindagi",
     "lines": [
-      "Hoga koi aisa bhi ki jo 'Ghalib' ko na jaane,",
-      "Shaayar to wo achchha hai p badnaam bahut hai."
+      "Apni izzat aur waqt ki keemat samjho,",
+      "Har kisi ke liye available mat raho."
     ]
   },
   {
     "id": 306,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Hum to khamosh rahne waale the,",
-      "Teri aankhon ne boltaa kar diya."
+      "Dil ke zakhmon ko mat kuredo tum,",
+      "Ye wo shole hain jo bhadak jaayein."
     ]
   },
   {
     "id": 307,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Hausla",
     "lines": [
-      "Dil hi to hai na sang-o-khisht dard se bhar na aaye kyun,",
-      "Roenge hum hazaar baar koi humein staae kyun."
+      "Patjhad se ped kabhi marta nahi,",
+      "Wo bas naye patton ki taiyaari karta hai."
     ]
   },
   {
     "id": 308,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Dil mein ummeed ki koi kiran nahi,",
-      "Raat kaali hai raasta dhundhlaa."
+      "Gham-e-hasti ka Asad kis se ho juz marg ilaaj,",
+      "Shama har rang mein jalti hai sahar hone tak."
     ]
   },
   {
     "id": 309,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Mehnat",
     "lines": [
-      "Dair nahi haram nahi dar nahi aastaan nahi,",
-      "Baithe hain rahguzar pe hum ghair humein uthaaye kyun."
+      "Taqdeer ko kosna band karo,",
+      "Apne haathon se apni kahani khud likho."
     ]
   },
   {
     "id": 310,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Hum ne har gham ko muskura ke piyaa,",
-      "Log samjhe ki hum nshe mein hain."
+      "Zindagi ke safar mein tanhai,",
+      "Sabse sachchi rafeeq nikli hai."
     ]
   },
   {
     "id": 311,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Kamyabi",
     "lines": [
-      "Jab wo jmaal-e-dilafroz soorat-e-mehar-e-nimroz,",
-      "Aap hi ho nzaaraa-soz parde mein munh chhupaae kyun."
+      "Asli kamyabi paise mein nahi,",
+      "Is baat mein hai ki kitne chehron par muskaan laaye."
     ]
   },
   {
     "id": 312,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Tiri yaadon ka kaarwaan guzra,",
-      "Dhool udti rahi nigaahon mein."
+      "Hasratein jitni bhi thin sab khaak mein mil hi gayin,",
+      "Ek yahi hasrat rahi ki zindagi kya cheez thi."
     ]
   },
   {
@@ -2553,142 +2866,160 @@
     "lines": [
       "Qaid-e-hayaat o band-e-gham asl mein donon ek hain,",
       "Rahne do imtihaan mein dil ko sukoon aaye kyun."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 314,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Sabr",
     "lines": [
-      "Zindagi bhar ka khwaab tha jo miraa,",
-      "Ek pal mein bikhar ke rah gaya wo."
+      "Chalta hua paani apna rasta khud dhoondh leta hai,",
+      "Bas rukne ka naam mat lo."
     ]
   },
   {
     "id": 315,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Husn aur us pe husn-e-zan rah gayi boolahawas ki sharm,",
-      "Apne pe etmaad hai ghair ko aazmaaye kyun."
+      "Hum ne deewangi mein jo khoya,",
+      "Hosh waalon ko kya khabar us ki."
     ]
   },
   {
     "id": 316,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Lakshya",
     "lines": [
-      "Hum ne tanhaaiyon se baat kri,",
-      "Jab zmaane ne munh phiraayaa tha."
+      "Ek waqt mein ek hi teer chalao,",
+      "Magar nishana bilkul pakka rakho."
     ]
   },
   {
     "id": 317,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Waaiz na tum piyo na kisi ko pilaa sko,",
-      "Kya baat hai tumhaari shraafat ki baat hai."
+      "Aaghaaz-e-shauq tha ki wo bechain ho uthe,",
+      "Anjaam-e-ishq tha ki humein hosh aa gaya."
     ]
   },
   {
     "id": 318,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Sapne",
     "lines": [
-      "Tere waade ki dhoop mein jal kar,",
-      "Saae bhi apne jal gaye saare."
+      "Aaj jo khwaab ajeeb lagte hain logon ko,",
+      "Kal wahi tumhari pehchaan banenge."
     ]
   },
   {
     "id": 319,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Hain rang-e-zard o aah-e-sard o ashk-e-khoonin,",
-      "Ye tin tohfe diye hain mujhe mohabbat ne."
+      "Shaam aayi to phir teri yaadein,",
+      "Dil ke darwaaze khatkhataane lagin."
     ]
   },
   {
     "id": 320,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Himmat",
     "lines": [
-      "Dil ki dharakan pukaarti hai tujhe,",
-      "Tu na jaane kahaan chhupaa baithaa."
+      "Akele khade rehne ka saahas rakho,",
+      "Sach aur mehnat ke saath bheed kam hi hoti hai."
     ]
   },
   {
     "id": 321,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Ishq par kuchh na chlaa zor kisi ka 'Ghalib',",
-      "Ye wo shola hai jo bharaktaa hai hawa ke bghair."
+      "Be-dar-o-deewaar sa ek ghar banana chahiye,",
+      "Koi hamsaaya na ho aur paasbaan koi na ho."
     ]
   },
   {
     "id": 322,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Yakeen",
     "lines": [
-      "Hum ne shishon pe ashk likh rakkhe,",
-      "Parhne waale nigaah pher gaye."
+      "Kisi ke kehne se tumhari qadar kam nahi hoti,",
+      "Apni asli keemat khud pehchano."
     ]
   },
   {
     "id": 323,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Aaina kyun na doon ki tamaasha kahein jise,",
-      "Aisa kahaan se laaoon ki tujh saa kahein jise."
+      "Mujh se parhez karne waale sun,",
+      "Tera saaya bhi mera deewana hai."
     ]
   },
   {
     "id": 324,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Discipline",
     "lines": [
-      "Tiri be-gaangi ka kya shikwa,",
-      "Hum bhi khud se kahaan wfaadaar rahe."
+      "Aalas tumhara sabse bada dushman hai,",
+      "Ise har roz subah haraana padta hai."
     ]
   },
   {
     "id": 325,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Hasrat-e-did mein har lamha guzartaa hi raha,",
-      "Dil wo kashti tha jo driyaa mein utartaa hi raha."
+      "Tere waade pe aitbaar nahi,",
+      "Dil ko phir bhi qaraar aata hai."
     ]
   },
   {
     "id": 326,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Soch",
     "lines": [
-      "Shaam-e-firaaq mein dil ne pukaaraa,",
-      "Laut aao ki raat gahri hai."
+      "Zindagi mein jo chahiye uske piche bhago,",
+      "Baaki sab khud peeche aane lagega."
     ]
   },
   {
     "id": 327,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Be-khudi mein jo kaha us pe pshemaan na hue,",
-      "Ishq ke raaz kabhi dil se numaayaan na hue."
+      "Zindagi ki kitaab ke panne,",
+      "Hawa ke jhonke uda ke le jaate hain."
     ]
   },
   {
     "id": 328,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Waqt",
     "lines": [
-      "Hum ne har zakhm ko chhupaa ke rkhaa,",
-      "Duniya waale mzaak na bnaaen."
+      "Aaj ka dard kal ki taaqat banega,",
+      "Bas aaj ke din ko paar kar jaao."
     ]
   },
   {
     "id": 329,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Raat pi may to subh ko taubaa kar li,",
-      "Rind ke rind rahe haath se jannat na gayi."
+      "Jahan tera naqsh-e-qadam dekhte hain,",
+      "Khayabaan khayabaan iram dekhte hain."
     ]
   },
   {
     "id": 330,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Safar",
     "lines": [
-      "Tere qadmon ki dhool maathe pe,",
-      "Taaj se barh ke maanti hai nazar."
+      "Manzil tak pahunchne ka maza tabhi aata hai,",
+      "Jab raasta mushkilon se bhara raha ho."
     ]
   },
   {
@@ -2697,14 +3028,16 @@
     "lines": [
       "Nazar mein khatakti hai be-rang duniya,",
       "Mohabbat ka ek rang bhar de khudaayaa."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 332,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Zindagi ka ye kaisaa sauda hai,",
-      "Nfaa kam hai khsaaraa zyada hai."
+      "Hum to khamosh rehne waale the,",
+      "Teri aankhon ne bolta kar diya."
     ]
   },
   {
@@ -2713,142 +3046,160 @@
     "lines": [
       "Zindagi ka safar bhi ek imtihaan nikla,",
       "Jis mor par mure hum dard ka mkaan nikla."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 334,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Koshish",
     "lines": [
-      "Hum ne har mor pe tujhe dhoondhaa,",
-      "Tu milaa bhi to ek ajnabi ki tarah."
+      "Har naya hunar tumhari aamdani aur izzat,",
+      "Dono ko badhane ki taaqat rakhta hai."
     ]
   },
   {
     "id": 335,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Har ek mkaan pe tha qabzaa tiri khamoshi ka,",
+      "Har ek makaan pe tha qabza teri khamoshi ka,",
       "Pukaarte rahe hum aur sada na aayi koi."
     ]
   },
   {
     "id": 336,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Umeed",
     "lines": [
-      "Tiri tanhai mein ghuli saansein,",
-      "Hum ko jeene ka hausla dengi."
+      "Naumeedi ko paas mat aane do,",
+      "Har raat ke baad suraj nikalna tay hai."
     ]
   },
   {
     "id": 337,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Manzil ki tamanna mein jo raahi bhatak gaye,",
-      "Un ke qadam bhi naqsh-e-safar ban ke rah gaye."
+      "Dil mein ummeed ki kiran kam hai,",
+      "Raat kaali hai raasta dhundhla."
     ]
   },
   {
     "id": 338,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Jeet",
     "lines": [
-      "Dil ki wiraaniyon ka kya khie,",
-      "Shahar ujda to koi baat na thi."
+      "Apni har kamzori ko apna hathiyaar banao,",
+      "Phir koi tumhe hara nahi paayega."
     ]
   },
   {
     "id": 339,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Shauq ka daayraa wsia bahut,",
-      "Dil ki duniya magar sanwar na saki."
+      "Dekhna taqreer ki lazzat ki jo us ne kaha,",
+      "Maine ye jaana ki goya ye bhi mere dil mein hai."
     ]
   },
   {
     "id": 340,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Zindagi",
     "lines": [
-      "Hum ne lafzon ko aaina samjhaa,",
-      "Log samjhe ki ye tamaasha hai."
+      "Muskura ke jeena ek kala hai,",
+      "Ise har gham ke beech bhi zinda rakho."
     ]
   },
   {
     "id": 341,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Aaghaaz-e-shauq tha ki wo bechain ho uthe,",
-      "Anjaam-e-ishq tha ki humein hosh aa gaya."
+      "Teri yaadon ka kaarwaan guzra,",
+      "Dhool udti rahi nigaahon mein."
     ]
   },
   {
     "id": 342,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Hausla",
     "lines": [
-      "Tere bghair bhi hum ji to rahe hain lekin,",
-      "Ye wo jeena hai jis pe rone ko ji chaahtaa hai."
+      "Udaan unchi rakhni hai to,",
+      "Ghirne ka khauf dil se nikaal do."
     ]
   },
   {
     "id": 343,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Gham-e-rozgaar ne jab bhi humein staayaa hai,",
-      "Tere khayaal ne aa kar gle lgaayaa hai."
+      "Shauq ka rang badalta hai zamaane ke saath,",
+      "Hum wahi rind rahe saagar o meena ke saath."
     ]
   },
   {
     "id": 344,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Mehnat",
     "lines": [
-      "Hum ne kaanton ko phool samjhaa tha,",
-      "Us ki aankhon mein doob kar ke kabhi."
+      "Jitni zyada mehnat karoge aaj,",
+      "Utna hi aasan aane wala kal hoga."
     ]
   },
   {
     "id": 345,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Ghalib ka klaam hi kuchh aisa dil-nshin hai,",
-      "Sunte hain sab jise wo deewana ho gaya."
+      "Dil ki dhadkan pukaarti hai tujhe,",
+      "Tu na jaane kahaan chhupa baitha."
     ]
   },
   {
     "id": 346,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Kamyabi",
     "lines": [
-      "Tiri furqat mein jo guzaari hai,",
-      "Umr bhar ka wahi asaasaa hai."
+      "Duniya jhukti hai sirf unke aage,",
+      "Jo apni sharton par kaamyaab hote hain."
     ]
   },
   {
     "id": 347,
+    "category": "shayari",
     "tag": "Mirza Ghalib",
     "lines": [
-      "Tere waade pe aitbaar nahi,",
-      "Dil ko phir bhi qaraar aata hai."
+      "Hazaron khwaab aankhon mein sajaaye baithe hain,",
+      "Ek teri deed ki aas lagaaye baithe hain."
     ]
   },
   {
     "id": 348,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Sabr",
     "lines": [
-      "Dil ke armaan pighal ke ashk bne,",
-      "Raat ke sannaate mein bahte rahe."
+      "Jab kuch samajh na aaye,",
+      "To shant reh kar apna farz nibhaate raho."
     ]
   },
   {
     "id": 349,
-    "tag": "Mirza Ghalib",
+    "category": "shayari",
+    "tag": "Jaun Elia",
     "lines": [
-      "Tang-dasti agar na ho 'Ghalib',",
-      "Tandurusti hazaar neamat hai."
+      "Shaam-e-firaaq mein dil ne pukaara,",
+      "Laut aao ki raat gehri hai."
     ]
   },
   {
     "id": 350,
-    "tag": "Jaun Elia",
+    "category": "motivation",
+    "tag": "Lakshya",
     "lines": [
-      "Hum ne har khwaab ko sjaayaa tha,",
-      "Toofaan aaya to sab bhaa le gaya."
+      "Bina maqsad ki zindagi,",
+      "Bina patwar ki naav jaisi hoti hai."
     ]
   },
   {
@@ -2857,110 +3208,124 @@
     "lines": [
       "Guzar gaya wo zamaana ki jab mohabbat thi,",
       "Ab to bas yaad ka ek saaya bchaa hai dil mein."
-    ]
+    ],
+    "category": "shayari"
   },
   {
     "id": 352,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Tere kooche ki khaak chhaan ke hum,",
-      "Apne wiraane ko laut aaye hain."
+      "Koi mere dil se poochhe tere teer-e-neem-kash ko,",
+      "Ye khalish kahaan se hoti jo jigar ke paar hota."
     ]
   },
   {
     "id": 353,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Sapne",
     "lines": [
-      "Hawa-e-daur-e-may o saaz-e-bazm kam na hua,",
-      "Hum hi badal gaye mahfil ka rang kam na hua."
+      "Neend kam aur mehnat zyada karo,",
+      "Yahi bade khwaab sach karne ka usool hai."
     ]
   },
   {
     "id": 354,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Zindagi ek saza shi lekin,",
-      "Hum ne hans kar ise guzaara hai."
+      "Tere qadmon ki dhool maathe pe,",
+      "Taaj se badh ke maanti hai nazar."
     ]
   },
   {
     "id": 355,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Himmat",
     "lines": [
-      "Hum ko to bas tiri aarzoo thi ai sanam,",
-      "Duniya ki daulton se srokaar kya humein."
+      "Har taqleef tumhe andar se,",
+      "Aur zyada majboot karne aati hai."
     ]
   },
   {
     "id": 356,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Hum ne tanhai ko gle se lgaayaa,",
-      "Jab kisi ne wafa na nibhaaee."
+      "Ishq par kuchh na chala zor kisi ka Ghalib,",
+      "Ye wo shola hai jo bhadakta hai hawa ke baghair."
     ]
   },
   {
     "id": 357,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Yakeen",
     "lines": [
-      "Dil mein tha jo dard wo lafzon mein dhal gaya,",
-      "Shaayar ka har ek sher zmaane ko khal gaya."
+      "Ek sachchi lagan lakhon bahaanon par,",
+      "Hamesha bhaari padti hai."
     ]
   },
   {
     "id": 358,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Tere jaane ka gham nahi mujh ko,",
-      "Gham to ye hai ki tu na samjhaa mujhe."
+      "Zindagi ka ye kaisa sauda hai,",
+      "Nafa kam hai khasaara zyada hai."
     ]
   },
   {
     "id": 359,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Discipline",
     "lines": [
-      "Naseeb mein jo likhaa tha wo paa liya hum ne,",
-      "Khudi ko mitaa kar tujhe paa liya hum ne."
+      "Apne har din ka hisaab khud se lo,",
+      "Kya aaj kuch naya seekha ya waqt ganwaya."
     ]
   },
   {
     "id": 360,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Dil ke taaron pe jab hawa guzri,",
-      "Ek nyaa naghmaa gungunaayaa gaya."
+      "Kahaan may-khaane ka darwaaza Ghalib aur kahaan waaiz,",
+      "Par itna jaante hain kal wo jaata tha ki hum nikle."
     ]
   },
   {
     "id": 361,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Soch",
     "lines": [
-      "Dilon ke taar jo toote to phir na jur paaye,",
-      "Hawa ke dosh pe sookhe gulaab udte rahe."
+      "Doosron ki kamyabi se jalna chhodo,",
+      "Unse seekh kar khud aage badho."
     ]
   },
   {
     "id": 362,
+    "category": "shayari",
     "tag": "Jaun Elia",
     "lines": [
-      "Hum ne har dard ko chhupaayaa yoon,",
-      "Jaise koi khzaanaa ho dil mein."
+      "Teri aankhon ki be-rukhi keh gayi,",
+      "Hum tere dil mein ab nahi rehte."
     ]
   },
   {
     "id": 363,
-    "tag": "Mirza Ghalib",
+    "category": "motivation",
+    "tag": "Waqt",
     "lines": [
-      "Safar-e-ishq mein jo raahabar milaa mujh ko,",
-      "Usi ne raah mein tanha mujhe chhod diya."
+      "Waqt se pehle kuch nahi milta,",
+      "Aur waqt ke baad kuch rehta nahi."
     ]
   },
   {
     "id": 364,
-    "tag": "Jaun Elia",
+    "category": "shayari",
+    "tag": "Mirza Ghalib",
     "lines": [
-      "Tiri yaadon ke saae mein rahakar,",
-      "Hum ne duniya ko bhool jaana chaaha."
+      "Dil-e-nadaan ki baatein samajh na paaye log,",
+      "Humne har zakhm ko hans kar chhupaya hai."
     ]
   }
 ]

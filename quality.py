@@ -13,6 +13,20 @@ BLOCKED_WORDS = {
     "gaali", "nafrat", "dhokha", "ghamand", "kamina", "apmaan", "laash"
 }
 
+SHAYARI_TAGS = {"jaun elia", "mirza ghalib"}
+
+def get_quote_category(item):
+    """Returns normalized content category ('shayari' or 'motivation')."""
+    if not isinstance(item, dict):
+        return "motivation"
+    cat = (item.get("category") or "").strip().lower()
+    if cat in ("shayari", "motivation"):
+        return cat
+    tag = (item.get("tag") or "").strip().lower()
+    if tag in SHAYARI_TAGS or "ghalib" in tag or "jaun" in tag:
+        return "shayari"
+    return "motivation"
+
 HIGH_IMPACT_KEYWORDS = {
     "मंज़िल", "हौसला", "मेहनत", "सब्र", "वक़्त", "क़िस्मत", "तक़दीर",
     "जीत", "इतिहास", "रास्ता", "पहचान", "सफलता", "अनुशासन", "विश्वास", "सपना",
@@ -25,7 +39,10 @@ HIGH_IMPACT_KEYWORDS = {
     "tamanna", "aarzoo", "yaad", "khamoshi", "ghalib", "jaun", "elia", "zakhm",
     "wafa", "manzil", "hausla", "sabr", "waqt", "kismat", "taqdeer", "saqi",
     "khuda", "asar", "gham", "hasrat", "aankhein", "chehra", "shayari", "nazar",
-    "jahaan", "raat", "armaan", "junoon", "baat", "hum", "tum", "sukoon"
+    "jahaan", "raat", "armaan", "junoon", "baat", "hum", "tum", "sukoon",
+    "mehnat", "kamyabi", "safalta", "himmat", "lakshya", "sapna", "sapne",
+    "yakeen", "bharosa", "iraada", "koshish", "jeet", "jeetna", "safar", "soch",
+    "udaan", "shuruat", "discipline", "raasta", "pehchaan", "umeed", "ummeed"
 }
 
 def validate_quote(q):
@@ -45,6 +62,10 @@ def validate_quote(q):
     
     if not tag or len(tag) < 2 or len(tag) > 30:
         return False, f"Invalid tag '{tag}' in quote {qid}"
+
+    raw_cat = q.get("category")
+    if raw_cat is not None and raw_cat not in ("shayari", "motivation"):
+        return False, f"Invalid category '{raw_cat}' in quote {qid}"
     
     if not isinstance(lines, list) or len(lines) < 2 or len(lines) > 4:
         return False, f"Quote {qid} must have 2 to 4 lines, found {len(lines)}"
@@ -100,14 +121,21 @@ def score_candidate(q, history):
     # 1. Line Balance Score (0-20): lower variance = more symmetric typography
     balance_score = max(0.0, 20.0 - (variance * 0.5))
 
-    # 2. Tag Freshness Score (0-25): penalize repeating the same tag as recent posts
-    recent_tags = [h.get("tag") for h in history[-7:] if h.get("tag")]
-    if not recent_tags:
+    # 2. Tag Freshness Score (0-25): compare against recent published posts in the same category
+    # This ensures Shayari days alternate Mirza Ghalib <-> Jaun Elia and Motivation days rotate themes cleanly.
+    q_cat = get_quote_category(q)
+    same_cat_tags = [
+        h.get("tag") for h in history
+        if h.get("status") == "published" and h.get("tag") and get_quote_category(h) == q_cat
+    ][-10:]
+    if not same_cat_tags:
         freshness_score = 25.0
-    elif tag == recent_tags[-1]:
-        freshness_score = 5.0  # posted yesterday
-    elif tag in recent_tags:
-        freshness_score = 18.0 # posted within last 7 days (encourages alternation)
+    elif tag == same_cat_tags[-1]:
+        freshness_score = 4.0  # posted in previous slot of this category
+    elif tag in same_cat_tags[-3:]:
+        freshness_score = 15.0
+    elif tag in same_cat_tags:
+        freshness_score = 20.0
     else:
         freshness_score = 25.0 # fresh theme
 
@@ -128,7 +156,7 @@ def score_candidate(q, history):
             rhyme_score = 16.0  # Standard classical Urdu sher cadence
 
     # 4. High Impact Keywords (0-20)
-    full_text = " ".join(lines)
+    full_text = " ".join(lines).lower()
     keyword_hits = sum(1 for kw in HIGH_IMPACT_KEYWORDS if kw in full_text)
     keyword_score = min(20.0, max(8.0, keyword_hits * 7.0))
 
@@ -191,11 +219,13 @@ def is_duplicate_or_too_similar(candidate, published_quotes):
 
 def select_best_candidate(quotes, history):
     """
-    Selects the highest quality valid candidate that has not been posted yet
-    and has no content duplication with published history.
-    Returns (selected_quote, score, evaluated_candidates_count)
+    Selects the highest quality valid candidate that has not been posted yet,
+    alternating daily between 'shayari' and 'motivation' categories, and
+    ensuring zero content duplication with published history.
+    Returns (selected_quote, score, total_valid_unposted_count)
     """
-    used_ids = {h.get("id") for h in history if h.get("status") == "published"}
+    pub_entries = [h for h in history if h.get("status") == "published"]
+    used_ids = {h.get("id") for h in pub_entries}
     quotes_by_id = {q.get("id"): q for q in quotes if isinstance(q, dict) and "id" in q}
     published_quotes = [quotes_by_id[qid] for qid in used_ids if qid in quotes_by_id]
     
@@ -204,7 +234,7 @@ def select_best_candidate(quotes, history):
     if not unposted:
         return None, 0.0, 0
     
-    scored_candidates = []
+    valid_unposted = []
     for q in unposted:
         is_valid, reason = validate_quote(q)
         if not is_valid:
@@ -214,14 +244,25 @@ def select_best_candidate(quotes, history):
         is_dup, dup_reason = is_duplicate_or_too_similar(q, published_quotes)
         if is_dup:
             continue
-            
-        score = score_candidate(q, history)
-        scored_candidates.append((score, q))
-    
-    if not scored_candidates:
-        return None, 0.0, len(unposted)
-    
+
+        valid_unposted.append(q)
+
+    if not valid_unposted:
+        return None, 0.0, 0
+
+    # Strict daily alternation: Shayari <-> Motivation
+    target_category = None
+    if pub_entries:
+        last_pub = pub_entries[-1]
+        last_cat = get_quote_category(last_pub)
+        target_category = "motivation" if last_cat == "shayari" else "shayari"
+
+    target_pool = [q for q in valid_unposted if get_quote_category(q) == target_category] if target_category else valid_unposted
+    if not target_pool:
+        target_pool = valid_unposted
+
+    scored_candidates = [(score_candidate(q, history), q) for q in target_pool]
     scored_candidates.sort(key=lambda x: x[0], reverse=True)
     best_score, best_quote = scored_candidates[0]
-    return best_quote, best_score, len(scored_candidates)
+    return best_quote, best_score, len(valid_unposted)
 

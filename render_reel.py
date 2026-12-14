@@ -509,32 +509,53 @@ def render_reel_cover(qid, tag, lines, out_path, category=None):
     d = ImageDraw.Draw(img)
     d.text(((W - w_wm) / 2, 225), wm_text, font=fl_wm, fill=tag_accent)
 
-    # 2. Compute responsive typography inside 830px inner width so lines avoid orphan wraps
+    # 2. Compute responsive typography for 4 to 7 line reels inside 830px safe width
     all_text = " ".join(lines)
-    size = 50 if len(lines) <= 2 else (46 if len(lines) == 3 else 44)
-    wrapped_lines = wrap_quote_lines(lines, d, get_text_font(all_text, size, bold=True), max_width=830)
-    while (len(wrapped_lines) > 6 or max((d.textlength(ln, font=get_text_font(all_text, size, bold=True)) for ln in wrapped_lines), default=0) > 835) and size > 36:
+    n_orig = len(lines)
+    if n_orig <= 2:
+        size = 50
+    elif n_orig == 3:
+        size = 46
+    elif n_orig == 4:
+        size = 44
+    elif n_orig == 5:
+        size = 42
+    elif n_orig == 6:
+        size = 39
+    else:
+        size = 37
+
+    line_mult = 1.56 if n_orig <= 4 else (1.46 if n_orig <= 6 else 1.40)
+
+    while True:
+        fm = get_text_font(all_text, size, bold=True)
+        wrapped_lines = wrap_quote_lines(lines, d, fm, max_width=835)
+        max_w = max((d.textlength(ln, font=fm) for ln in wrapped_lines), default=0)
+        line_spacing = int(size * line_mult)
+        est_inner_h = (34 if cat == "motivation" else 0) + 48 + 26 + 68 + len(wrapped_lines) * line_spacing + 46
+        est_card_h = est_inner_h + 100
+        if (max_w <= 840 and len(wrapped_lines) <= 10 and est_card_h <= 1020) or size <= 30:
+            break
         size -= 2
-        wrapped_lines = wrap_quote_lines(lines, d, get_text_font(all_text, size, bold=True), max_width=830)
 
     fm = get_text_font(all_text, size, bold=True)
-    line_spacing = int(size * 1.62)
+    line_spacing = int(size * line_mult)
     n_rendered = len(wrapped_lines)
 
     # Measure vertical layout centered around Y = 900
     kicker_h = 34 if cat == "motivation" else 0
     badge_h = 48
     divider_h = 26
-    top_quote_gap = 68
+    top_quote_gap = 64
     lines_h = n_rendered * line_spacing
-    bottom_quote_gap = 46
+    bottom_quote_gap = 42
 
     inner_h = kicker_h + badge_h + divider_h + top_quote_gap + lines_h + bottom_quote_gap
-    card_pad_top = 56
-    card_pad_bot = 52
+    card_pad_top = 50
+    card_pad_bot = 46
     card_h = inner_h + card_pad_top + card_pad_bot
-    card_top = int(900 - card_h / 2)
-    card_left, card_right = 58, W - 58
+    card_top = max(320, int(900 - card_h / 2))
+    card_left, card_right = 56, W - 56
     card_bot = card_top + card_h
 
     # 3. Sleek Dark Frosted Glass Card behind header + quote for >10:1 contrast on ALL 16 themes

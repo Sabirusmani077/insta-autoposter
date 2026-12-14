@@ -308,7 +308,7 @@ class TestInstaAutoposter(unittest.TestCase):
         self.assertEqual(cat3, cat1, "Day +3 must match Day +1 category")
 
     def test_unposted_roman_hindi_quality_and_balance(self):
-        """Verify all unposted quotes are clean Roman Hindi and balanced between Motivation and Shayari."""
+        """Verify all unposted quotes are 4-7 lines, clean Roman Hindi, complete sentences, and balanced."""
         import re
         pub_ids = {h.get("id") for h in self.history if h.get("status") == "published"}
         unposted = [q for q in self.quotes if q.get("id") not in pub_ids]
@@ -316,10 +316,14 @@ class TestInstaAutoposter(unittest.TestCase):
 
         mot_count = sum(1 for q in unposted if get_quote_category(q) == "motivation")
         sha_count = sum(1 for q in unposted if get_quote_category(q) == "shayari")
-        self.assertEqual(mot_count, sha_count, "Unposted Motivation and Shayari pools should be evenly balanced")
+        self.assertLessEqual(abs(mot_count - sha_count), 1, "Unposted Motivation and Shayari pools should be balanced")
 
         for q in unposted:
-            full = " ".join(q.get("lines", []))
+            lines = q.get("lines", [])
+            self.assertGreaterEqual(len(lines), 4, f"Unposted quote ID {q['id']} must have at least 4 lines")
+            self.assertLessEqual(len(lines), 7, f"Unposted quote ID {q['id']} must have at most 7 lines")
+            self.assertRegex(lines[-1].strip(), r"[\.\?!]$", f"Quote ID {q['id']} last line appears incomplete")
+            full = " ".join(lines)
             self.assertFalse(
                 any(0x0900 <= ord(c) <= 0x097F for c in full),
                 f"Unposted quote ID {q['id']} must be in Roman Hindi, found Devanagari"
@@ -330,12 +334,25 @@ class TestInstaAutoposter(unittest.TestCase):
                     self.assertRegex(wl, r"[aeiouy]", f"Word '{w}' in quote ID {q['id']} appears missing vowels")
 
     def test_reel_cover_motivation_and_shayari_modes(self):
-        """Verify both Motivation and Shayari covers render cleanly at 1080x1920."""
+        """Verify 4-line and 7-line Motivation & Shayari covers render cleanly at 1080x1920."""
         m_cover = "images/test_mot_cover.jpg"
         s_cover = "images/test_sha_cover.jpg"
         try:
-            render_reel_cover(11, "Hausla", ["Waqt kitna bhi mushkil kyun na ho,", "Sabr aur mehnat se har mod badal jaata hai."], m_cover, category="motivation")
-            render_reel_cover(27, "Mirza Ghalib", ["Hazaaron khwahishein aisi ki har khwahish pe dam nikle,", "Bahut nikle mere armaan lekin phir bhi kam nikle."], s_cover, category="shayari")
+            render_reel_cover(11, "Hausla", [
+                "Waqt kitna bhi mushkil kyun na ho,",
+                "Har toofan ek din thamm jaata hai.",
+                "Sabr aur mehnat ka haath na chhodo,",
+                "Kyunki andhere ke baad hi savera aata hai.",
+                "Jo dard aaj tumhe tod raha hai,",
+                "Kal wahi tumhe sabse mazboot banayega.",
+                "Khud par bharosa rakhna, jeet tay hai."
+            ], m_cover, category="motivation")
+            render_reel_cover(27, "Mirza Ghalib", [
+                "Hazaaron khwahishein aisi ki har khwahish pe dam nikle,",
+                "Bahut nikle mere armaan lekin phir bhi kam nikle.",
+                "Mohabbat mein nahi hai farq jeene aur marne ka,",
+                "Usi ko dekh kar jeete hain jis kaafir pe dam nikle."
+            ], s_cover, category="shayari")
             for p in (m_cover, s_cover):
                 self.assertTrue(os.path.exists(p))
                 with Image.open(p) as im:

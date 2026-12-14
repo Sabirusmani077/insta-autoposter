@@ -67,8 +67,8 @@ def validate_quote(q):
     if raw_cat is not None and raw_cat not in ("shayari", "motivation"):
         return False, f"Invalid category '{raw_cat}' in quote {qid}"
     
-    if not isinstance(lines, list) or len(lines) < 2 or len(lines) > 4:
-        return False, f"Quote {qid} must have 2 to 4 lines, found {len(lines)}"
+    if not isinstance(lines, list) or len(lines) < 2 or len(lines) > 7:
+        return False, f"Quote {qid} must have 2 to 7 lines, found {len(lines)}"
 
     full_text = " ".join(lines)
 
@@ -140,13 +140,16 @@ def score_candidate(q, history):
         freshness_score = 25.0 # fresh theme
 
     # 3. Rhyme / Cadence Score (0-20)
-    # Check end of line 2 and line 4 (or 1 and 2 if 2-line)
+    # Check end of paired couplets (lines 1/2, 2/4, or 4/6)
     rhyme_score = 14.0
-    if len(lines) == 4:
+    if len(lines) >= 4:
         end2 = lines[1].strip(" ,।!.-")[-3:]
         end4 = lines[3].strip(" ,।!.-")[-3:]
-        if end2 and end4 and (end2 == end4 or end2[-2:] == end4[-2:]):
+        end_last = lines[-1].strip(" ,।!.-")[-3:]
+        if (end2 and end4 and (end2 == end4 or end2[-2:] == end4[-2:])) or (end4 and end_last and end4[-2:] == end_last[-2:]):
             rhyme_score = 20.0
+        else:
+            rhyme_score = 17.0
     elif len(lines) == 2:
         end1 = lines[0].strip(" ,।!.-")[-3:]
         end2 = lines[1].strip(" ,।!.-")[-3:]
@@ -160,14 +163,14 @@ def score_candidate(q, history):
     keyword_hits = sum(1 for kw in HIGH_IMPACT_KEYWORDS if kw in full_text)
     keyword_score = min(20.0, max(8.0, keyword_hits * 7.0))
 
-    # 5. Readability / Word count (0-15)
+    # 5. Readability / Word count (0-15) - calibrated for 4 to 7 line multi-line reels
     word_count = len(full_text.split())
-    if 10 <= word_count <= 28:
+    if 18 <= word_count <= 65:
         readability_score = 15.0
-    elif 8 <= word_count <= 34:
-        readability_score = 10.0
+    elif 10 <= word_count <= 78:
+        readability_score = 11.0
     else:
-        readability_score = 6.0
+        readability_score = 7.0
 
     total_score = balance_score + freshness_score + rhyme_score + keyword_score + readability_score
     return round(total_score, 2)

@@ -362,6 +362,18 @@ class TestInstaAutoposter(unittest.TestCase):
                 if os.path.exists(p):
                     os.remove(p)
 
+    def test_reel_share_to_feed_disabled(self):
+        """Verify future Instagram Reels are created with share_to_feed='false' (Reels tab only, hidden from profile grid)."""
+        self.assertEqual(main.REEL_SHARE_TO_FEED, "false")
+        params = main.build_reel_container_params(
+            video_url="https://example.com/reel.mp4",
+            cover_url="https://example.com/cover.jpg",
+            caption="Test caption",
+            access_token="tok123"
+        )
+        self.assertEqual(params.get("media_type"), "REELS")
+        self.assertEqual(params.get("share_to_feed"), "false")
+
 if __name__ == "__main__":
     unittest.main()
 

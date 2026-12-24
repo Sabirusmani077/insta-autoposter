@@ -391,6 +391,19 @@ def resolve_public_url(rel_path, repo):
 
     return valid_url
 
+REEL_SHARE_TO_FEED = "false"
+
+def build_reel_container_params(video_url, cover_url, caption, access_token):
+    """Build Instagram Reel container parameters with profile grid feed disabled."""
+    return {
+        "media_type": "REELS",
+        "video_url": video_url,
+        "cover_url": cover_url,
+        "caption": caption,
+        "share_to_feed": REEL_SHARE_TO_FEED,
+        "access_token": access_token
+    }
+
 def publish():
     t = load("today.json", {})
     if t.get("skip"):
@@ -429,14 +442,11 @@ def publish():
                 time.sleep(10)
 
             print(f"Step 1: Creating Instagram Reel media container (Cycle {container_cycle+1}/2)...")
-            c_res = call("POST", f"{base}/{uid}/media", {
-                "media_type": "REELS",
-                "video_url": video_url,
-                "cover_url": cover_url,
-                "caption": t["caption"],
-                "share_to_feed": "true",
-                "access_token": tok
-            })
+            c_res = call(
+                "POST",
+                f"{base}/{uid}/media",
+                build_reel_container_params(video_url, cover_url, t["caption"], tok)
+            )
             container_id = c_res.get("id")
             if not container_id:
                 print("::error::Reel container creation did not return an ID:", c_res)

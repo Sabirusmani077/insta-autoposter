@@ -374,6 +374,34 @@ class TestInstaAutoposter(unittest.TestCase):
         self.assertEqual(params.get("media_type"), "REELS")
         self.assertEqual(params.get("share_to_feed"), "false")
 
+    def test_custom_user_backgrounds_exist_and_rotate(self):
+        """Verify all 7 user-uploaded backgrounds exist at 1080x1920 and rotate sequentially."""
+        from render_reel import get_custom_backgrounds
+        bgs = get_custom_backgrounds()
+        self.assertEqual(len(bgs), 7, "All 7 user-uploaded backgrounds must be present in backgrounds/")
+        for idx, bg_path in enumerate(bgs):
+            with Image.open(bg_path) as im:
+                self.assertEqual(im.size, (1080, 1920), f"{bg_path} must be 1080x1920")
+            out = f"images/test_custom_bg_{idx}.jpg"
+            try:
+                render_reel_cover(
+                    100 + idx,
+                    "Jaun Elia" if idx % 2 == 0 else "Hausla",
+                    [
+                        "Waqt kitna bhi mushkil kyun na ho,",
+                        "Har toofan ek din thamm jaata hai.",
+                        "Sabr aur mehnat ka haath na chhodo,",
+                        "Kyunki andhere ke baad hi savera aata hai."
+                    ],
+                    out,
+                    category="shayari" if idx % 2 == 0 else "motivation",
+                    bg_index=idx
+                )
+                self.assertTrue(os.path.exists(out))
+            finally:
+                if os.path.exists(out):
+                    os.remove(out)
+
 if __name__ == "__main__":
     unittest.main()
 

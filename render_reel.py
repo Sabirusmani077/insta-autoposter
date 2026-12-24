@@ -21,7 +21,78 @@ FL_PATH = os.path.join(FONTS_DIR, "Roboto-Regular.ttf")
 FLB_PATH = os.path.join(FONTS_DIR, "Roboto-Bold.ttf")
 
 AUDIO_DIR = os.path.join(ROOT, "audio")
+BACKGROUNDS_DIR = os.path.join(ROOT, "backgrounds")
 BGM_AUDIO = os.path.join(AUDIO_DIR, "bgm.mp3")
+
+CUSTOM_BG_STYLES = {
+    "bg_1.jpg": {
+        "mode": "dark",
+        "card_fill": (10, 12, 20, 155),
+        "accent": (245, 180, 130),
+        "tag_accent": (255, 205, 160),
+        "text_color": (255, 255, 255),
+        "center_y": 890,
+    },
+    "bg_2.jpg": {
+        "mode": "light",
+        "card_fill": (248, 244, 232, 168),
+        "accent": (125, 58, 30),
+        "tag_accent": (110, 50, 26),
+        "text_color": (32, 24, 18),
+        "center_y": 860,
+    },
+    "bg_3.jpg": {
+        "mode": "dark",
+        "card_fill": (14, 16, 28, 162),
+        "accent": (255, 205, 145),
+        "tag_accent": (255, 190, 130),
+        "text_color": (255, 255, 255),
+        "center_y": 870,
+    },
+    "bg_4.jpg": {
+        "mode": "dark",
+        "card_fill": (22, 5, 8, 172),
+        "accent": (245, 215, 150),
+        "tag_accent": (240, 200, 135),
+        "text_color": (255, 255, 255),
+        "center_y": 930,
+    },
+    "bg_5.jpg": {
+        "mode": "light",
+        "card_fill": (252, 247, 246, 170),
+        "accent": (122, 58, 66),
+        "tag_accent": (105, 48, 56),
+        "text_color": (30, 22, 28),
+        "center_y": 800,
+    },
+    "bg_6.jpg": {
+        "mode": "light",
+        "card_fill": (247, 244, 236, 170),
+        "accent": (96, 78, 44),
+        "tag_accent": (80, 65, 36),
+        "text_color": (26, 28, 30),
+        "center_y": 810,
+    },
+    "bg_7.jpg": {
+        "mode": "light",
+        "card_fill": (244, 247, 253, 175),
+        "accent": (46, 86, 136),
+        "tag_accent": (38, 72, 118),
+        "text_color": (24, 34, 56),
+        "center_y": 825,
+    },
+}
+
+def get_custom_backgrounds():
+    """Returns sorted list of user-uploaded background file paths inside backgrounds/."""
+    if not os.path.isdir(BACKGROUNDS_DIR):
+        return []
+    valid_exts = (".jpg", ".jpeg", ".png", ".webp")
+    files = sorted(
+        f for f in os.listdir(BACKGROUNDS_DIR)
+        if f.lower().endswith(valid_exts) and not f.startswith("raw_")
+    )
+    return [os.path.join(BACKGROUNDS_DIR, f) for f in files]
 BGM_TRACKS = [
     os.path.join(AUDIO_DIR, "bgm_1.mp3"),  # https://www.youtube.com/shorts/cpNcQ1LlgvY
     os.path.join(AUDIO_DIR, "bgm_2.mp3"),  # https://www.youtube.com/shorts/0Gf7LjkTSog
@@ -486,11 +557,42 @@ def wrap_quote_lines(lines, draw, font, max_width=820):
             wrapped.append(current)
     return wrapped
 
-def render_reel_cover(qid, tag, lines, out_path, category=None):
-    # Select theme dynamically based on quote ID
-    generator = THEME_GENERATORS[qid % len(THEME_GENERATORS)]
-    img, accent, tag_accent = generator(qid)
+def render_reel_cover(qid, tag, lines, out_path, category=None, bg_index=None):
+    # Prioritize user-uploaded custom backgrounds, rotating cleanly across all of them
+    custom_bgs = get_custom_backgrounds()
     cat = infer_category(tag, category)
+
+    if custom_bgs:
+        sel_idx = (bg_index if bg_index is not None else qid) % len(custom_bgs)
+        bg_path = custom_bgs[sel_idx]
+        bg_name = os.path.basename(bg_path)
+        style = CUSTOM_BG_STYLES.get(bg_name, {
+            "mode": "dark",
+            "card_fill": (10, 14, 24, 175),
+            "accent": (245, 215, 140),
+            "tag_accent": (235, 200, 125),
+            "text_color": (255, 255, 255),
+            "center_y": 890,
+        })
+        from PIL import ImageOps
+        raw_bg = Image.open(bg_path).convert("RGB")
+        img = raw_bg if raw_bg.size == (W, H) else ImageOps.fit(raw_bg, (W, H), method=Image.Resampling.LANCZOS)
+        mode = style["mode"]
+        card_fill = style["card_fill"]
+        accent = style["accent"]
+        tag_accent = style["tag_accent"]
+        text_color = style["text_color"]
+        center_y = style["center_y"]
+        theme_label = f"Custom BG #{sel_idx + 1}/{len(custom_bgs)} ({bg_name})"
+    else:
+        theme_idx = (bg_index if bg_index is not None else qid) % len(THEME_GENERATORS)
+        generator = THEME_GENERATORS[theme_idx]
+        img, accent, tag_accent = generator(qid)
+        mode = "dark"
+        card_fill = (8, 12, 24, 185)
+        text_color = (255, 255, 255)
+        center_y = 900
+        theme_label = f"Theme #{theme_idx}"
 
     d = ImageDraw.Draw(img)
 
@@ -504,7 +606,9 @@ def render_reel_cover(qid, tag, lines, out_path, category=None):
         (W + w_wm) / 2 + pill_pad_x, 225 + 36 + pill_pad_y
     )
     sh_pill = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(sh_pill).rounded_rectangle(pill_box, radius=20, fill=(0, 0, 0, 155))
+    wm_pill_bg = (0, 0, 0, 155) if mode == "dark" else (255, 252, 245, 195)
+    wm_outline = None if mode == "dark" else (accent[0], accent[1], accent[2], 95)
+    ImageDraw.Draw(sh_pill).rounded_rectangle(pill_box, radius=20, fill=wm_pill_bg, outline=wm_outline, width=1)
     img = Image.alpha_composite(img.convert("RGBA"), sh_pill).convert("RGB")
     d = ImageDraw.Draw(img)
     d.text(((W - w_wm) / 2, 225), wm_text, font=fl_wm, fill=tag_accent)
@@ -542,7 +646,7 @@ def render_reel_cover(qid, tag, lines, out_path, category=None):
     line_spacing = int(size * line_mult)
     n_rendered = len(wrapped_lines)
 
-    # Measure vertical layout centered around Y = 900
+    # Measure vertical layout centered around theme's optical center_y
     kicker_h = 34 if cat == "motivation" else 0
     badge_h = 48
     divider_h = 26
@@ -554,26 +658,25 @@ def render_reel_cover(qid, tag, lines, out_path, category=None):
     card_pad_top = 50
     card_pad_bot = 46
     card_h = inner_h + card_pad_top + card_pad_bot
-    card_top = max(320, int(900 - card_h / 2))
+    card_top = max(320, int(center_y - card_h / 2))
     card_left, card_right = 56, W - 56
     card_bot = card_top + card_h
 
-    # 3. Sleek Dark Frosted Glass Card behind header + quote for >10:1 contrast on ALL 16 themes
+    # 3. Adaptive Frosted Glass Card behind header + quote for crisp contrast on dark & light images
     card_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     cd = ImageDraw.Draw(card_layer)
-    # Soft outer shadow
     cd.rounded_rectangle(
         (card_left - 4, card_top + 6, card_right + 4, card_bot + 14),
         radius=38,
-        fill=(0, 0, 0, 95)
+        fill=(0, 0, 0, 85 if mode == "dark" else 40)
     )
     card_layer = card_layer.filter(ImageFilter.GaussianBlur(14))
     cd2 = ImageDraw.Draw(card_layer)
     cd2.rounded_rectangle(
         (card_left, card_top, card_right, card_bot),
         radius=36,
-        fill=(8, 12, 24, 185),
-        outline=(accent[0], accent[1], accent[2], 105),
+        fill=card_fill,
+        outline=(accent[0], accent[1], accent[2], 115),
         width=2
     )
     img = Image.alpha_composite(img.convert("RGBA"), card_layer).convert("RGB")
@@ -607,18 +710,19 @@ def render_reel_cover(qid, tag, lines, out_path, category=None):
     for ln in wrapped_lines:
         w = d.textlength(ln, font=fm)
         tx = (W - w) / 2
-        sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        ImageDraw.Draw(sh).text((tx + 2, cur_y + 3), ln, font=fm, fill=(0, 0, 0, 190))
-        sh = sh.filter(ImageFilter.GaussianBlur(4))
-        img = Image.alpha_composite(img.convert("RGBA"), sh).convert("RGB")
-        ImageDraw.Draw(img).text((tx, cur_y), ln, font=fm, fill=(255, 255, 255))
+        if mode == "dark":
+            sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            ImageDraw.Draw(sh).text((tx + 2, cur_y + 3), ln, font=fm, fill=(0, 0, 0, 190))
+            sh = sh.filter(ImageFilter.GaussianBlur(4))
+            img = Image.alpha_composite(img.convert("RGBA"), sh).convert("RGB")
+        ImageDraw.Draw(img).text((tx, cur_y), ln, font=fm, fill=text_color)
         cur_y += line_spacing
 
     # Closing quotation mark
     d = ImageDraw.Draw(img)
     d.text(((W - 44) / 2, cur_y - 6), "”", font=fq, fill=accent)
 
-    # 4. Bottom CTA (Safe Zone: Y = 1495, inside subtle pill above Reels caption area)
+    # 4. Bottom CTA (Safe Zone: Y = 1495, inside matching contrast pill above Reels caption area)
     fl_sub = get_latin_font(26)
     sub_text = (
         "Follow @sabir_usmani_077 for daily motivation"
@@ -629,18 +733,22 @@ def render_reel_cover(qid, tag, lines, out_path, category=None):
     cta_y = max(1495, card_bot + 55)
     cta_y = min(cta_y, 1560)
     cta_pill = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    cta_bg = (0, 0, 0, 130) if mode == "dark" else (255, 252, 245, 200)
+    cta_txt_col = (235, 240, 250) if mode == "dark" else text_color
+    cta_outline = None if mode == "dark" else (accent[0], accent[1], accent[2], 95)
     ImageDraw.Draw(cta_pill).rounded_rectangle(
         ((W - w_sub) / 2 - 22, cta_y - 8, (W + w_sub) / 2 + 22, cta_y + 34),
         radius=16,
-        fill=(0, 0, 0, 125)
+        fill=cta_bg,
+        outline=cta_outline,
+        width=1
     )
     img = Image.alpha_composite(img.convert("RGBA"), cta_pill).convert("RGB")
     d = ImageDraw.Draw(img)
-    d.text(((W - w_sub) / 2, cta_y), sub_text, font=fl_sub, fill=(235, 240, 250))
+    d.text(((W - w_sub) / 2, cta_y), sub_text, font=fl_sub, fill=cta_txt_col)
 
     img.convert("RGB").save(out_path, quality=95, optimize=True)
-    theme_idx = qid % len(THEME_GENERATORS)
-    print(f"Rendered Reel cover frame [Theme #{theme_idx}, {cat}]: {out_path} ({W}x{H})")
+    print(f"Rendered Reel cover frame [{theme_label}, {cat}]: {out_path} ({W}x{H})")
     return out_path
 
 def build_reel_video(frame_img, out_mp4, audio_file=None, duration=11):
@@ -711,12 +819,12 @@ def build_reel_video(frame_img, out_mp4, audio_file=None, duration=11):
     print(f"Successfully compiled Reel MP4: {out_mp4} ({size_mb:.2f} MB, {duration}s)")
     return out_mp4, duration
 
-def render_reel(qid, tag, lines, out_video_path, out_cover_path, duration=11, audio_file=None, category=None):
+def render_reel(qid, tag, lines, out_video_path, out_cover_path, duration=11, audio_file=None, category=None, bg_index=None):
     os.makedirs(os.path.dirname(os.path.abspath(out_video_path)), exist_ok=True)
     os.makedirs(os.path.dirname(os.path.abspath(out_cover_path)), exist_ok=True)
 
-    # 1. Render cover & base visual frame with daily unique procedural background
-    render_reel_cover(qid, tag, lines, out_cover_path, category=category)
+    # 1. Render cover & base visual frame rotating through user-uploaded backgrounds
+    render_reel_cover(qid, tag, lines, out_cover_path, category=category, bg_index=bg_index)
 
     # 2. Select background music (rotates across the 3 requested BGM tracks)
     if not audio_file:

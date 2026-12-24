@@ -117,7 +117,7 @@ def prepare():
     bgm_name = os.path.basename(selected_bgm) if selected_bgm else "fallback"
     reel_duration = max(13, min(19, int(8 + len(best_quote["lines"]) * 1.5)))
     print(f"Generating 1080x1920 {category.capitalize()} Reel video ({len(best_quote['lines'])} lines, {reel_duration}s, BGM: {bgm_name}, Track #{n % 3 + 1} of 3) and cover...")
-    render_reel(best_quote["id"], best_quote["tag"], best_quote["lines"], vid_abs_path, img_abs_path, duration=reel_duration, audio_file=selected_bgm, category=category)
+    render_reel(best_quote["id"], best_quote["tag"], best_quote["lines"], vid_abs_path, img_abs_path, duration=reel_duration, audio_file=selected_bgm, category=category, bg_index=n)
 
     # 4. Verify rendered video & cover
     if not os.path.exists(vid_abs_path):
